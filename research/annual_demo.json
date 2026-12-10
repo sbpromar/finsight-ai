@@ -1,0 +1,1351 @@
+{
+  "as_of": "2026-12-07",
+  "companies": {
+    "MSFT": {
+      "name": "MICROSOFT CORP",
+      "cik": 789019,
+      "years": [
+        {
+          "end": "2026-06-30",
+          "filed": "2026-07-29",
+          "accession": "0001193125-26-323660",
+          "values": {
+            "revenue": 331839000000.0,
+            "operating_income": 155237000000.0,
+            "net_income": 133749000000.0,
+            "cfo": 182935000000.0,
+            "capex": 115948000000.0,
+            "sbc": 12405000000.0,
+            "diluted_shares": 7453000000.0
+          }
+        },
+        {
+          "end": "2025-06-30",
+          "filed": "2026-07-29",
+          "accession": "0001193125-26-323660",
+          "values": {
+            "revenue": 281724000000.0,
+            "operating_income": 128528000000.0,
+            "net_income": 101832000000.0,
+            "cfo": 136162000000.0,
+            "capex": 64551000000.0,
+            "sbc": 11974000000.0,
+            "diluted_shares": 7465000000.0
+          }
+        },
+        {
+          "end": "2024-06-30",
+          "filed": "2026-07-29",
+          "accession": "0001193125-26-323660",
+          "values": {
+            "revenue": 245122000000.0,
+            "operating_income": 109433000000.0,
+            "net_income": 88136000000.0,
+            "cfo": 118548000000.0,
+            "capex": 44477000000.0,
+            "sbc": 10734000000.0,
+            "diluted_shares": 7469000000.0
+          }
+        },
+        {
+          "end": "2023-06-30",
+          "filed": "2025-07-30",
+          "accession": "0000950170-25-100235",
+          "values": {
+            "revenue": 211915000000.0,
+            "operating_income": 88523000000.0,
+            "net_income": 72361000000.0,
+            "cfo": 87582000000.0,
+            "capex": 28107000000.0,
+            "sbc": 9611000000.0,
+            "diluted_shares": 7472000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-09-30",
+        "filed": "2026-10-28",
+        "accession": "0001193125-26-436133",
+        "values": {
+          "revenue": 346445000000.0,
+          "operating_income": 163191000000.0,
+          "net_income": 142631000000.0,
+          "cfo": 195878000000.0,
+          "capex": 135921000000.0,
+          "sbc": 12556000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-09-30",
+        "filed": "2026-10-28",
+        "accession": "0001193125-26-436133",
+        "values": {
+          "cash": 20281000000.0,
+          "cash_and_investments": 64509000000.0,
+          "short_investments": 44228000000.0,
+          "total_debt": 35481000000.0,
+          "current_debt": 4391000000.0,
+          "noncurrent_debt": 31090000000.0,
+          "finance_leases": 70973000000.0,
+          "operating_leases": 27477000000.0,
+          "operating_leases_noncurrent": 21719000000.0,
+          "shares": 7427000000.0
+        }
+      },
+      "maturities": {
+        "end": "2026-06-30",
+        "filed": "2026-07-29",
+        "accession": "0001193125-26-323660",
+        "values": {
+          "12 месяцев": 9250000000.0,
+          "Год 2": 0.0,
+          "Год 3": 2001000000.0,
+          "Год 4": 0.0,
+          "Год 5": 500000000.0,
+          "После 5 лет": 34385000000.0
+        }
+      }
+    },
+    "ORCL": {
+      "name": "ORACLE CORP",
+      "cik": 1341439,
+      "years": [
+        {
+          "end": "2026-05-31",
+          "filed": "2026-06-22",
+          "accession": "0001193125-26-277521",
+          "values": {
+            "revenue": 67357000000.0,
+            "operating_income": 20606000000.0,
+            "net_income": 17087000000.0,
+            "cfo": 31977000000.0,
+            "capex": 55663000000.0,
+            "sbc": 4811000000.0,
+            "debt_repaid": 6942000000.0,
+            "diluted_shares": 2914000000.0
+          }
+        },
+        {
+          "end": "2025-05-31",
+          "filed": "2026-06-22",
+          "accession": "0001193125-26-277521",
+          "values": {
+            "revenue": 57399000000.0,
+            "operating_income": 17678000000.0,
+            "net_income": 12443000000.0,
+            "cfo": 20821000000.0,
+            "capex": 21215000000.0,
+            "sbc": 4674000000.0,
+            "debt_repaid": 15841000000.0,
+            "diluted_shares": 2866000000.0
+          }
+        },
+        {
+          "end": "2024-05-31",
+          "filed": "2026-06-22",
+          "accession": "0001193125-26-277521",
+          "values": {
+            "revenue": 52961000000.0,
+            "operating_income": 15353000000.0,
+            "net_income": 10467000000.0,
+            "cfo": 18673000000.0,
+            "capex": 6866000000.0,
+            "sbc": 3974000000.0,
+            "debt_repaid": 3500000000.0,
+            "diluted_shares": 2823000000.0
+          }
+        },
+        {
+          "end": "2023-05-31",
+          "filed": "2025-06-18",
+          "accession": "0000950170-25-087926",
+          "values": {
+            "revenue": 49954000000.0,
+            "operating_income": 13093000000.0,
+            "net_income": 8503000000.0,
+            "cfo": 17165000000.0,
+            "capex": 8695000000.0,
+            "sbc": 3547000000.0,
+            "debt_repaid": 21050000000.0,
+            "diluted_shares": 2766000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-08-31",
+        "filed": "2026-09-11",
+        "accession": "0001193125-26-389274",
+        "values": {
+          "revenue": 71776000000.0,
+          "operating_income": 23057000000.0,
+          "net_income": 18920000000.0,
+          "cfo": 46940000000.0,
+          "capex": 75660000000.0,
+          "sbc": 4814000000.0,
+          "debt_repaid": 10092000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-08-31",
+        "filed": "2026-09-11",
+        "accession": "0001193125-26-389274",
+        "values": {
+          "cash": 36369000000.0,
+          "short_investments": 708000000.0,
+          "current_debt": 7625000000.0,
+          "noncurrent_debt": 117712000000.0,
+          "finance_leases": 9185000000.0,
+          "finance_leases_current": 749000000.0,
+          "finance_leases_noncurrent": 8436000000.0,
+          "operating_leases": 34621000000.0,
+          "operating_leases_current": 4027000000.0,
+          "operating_leases_noncurrent": 30594000000.0,
+          "preferred": 4954000000.0,
+          "minority": 424000000.0,
+          "shares": 3024000000.0,
+          "lease_commitments": 288000000000.0
+        }
+      },
+      "maturities": {
+        "end": "2026-05-31",
+        "filed": "2026-06-22",
+        "accession": "0001193125-26-277521",
+        "values": {
+          "12 месяцев": 7210000000.0,
+          "Год 2": 10145000000.0,
+          "Год 3": 5500000000.0,
+          "Год 4": 7250000000.0,
+          "Год 5": 9750000000.0,
+          "После 5 лет": 90250000000.0
+        }
+      }
+    },
+    "CRM": {
+      "name": "Salesforce, Inc.",
+      "cik": 1108524,
+      "years": [
+        {
+          "end": "2026-01-31",
+          "filed": "2026-03-02",
+          "accession": "0001108524-26-000060",
+          "values": {
+            "revenue": 41525000000.0,
+            "operating_income": 8331000000.0,
+            "net_income": 7457000000.0,
+            "cfo": 14996000000.0,
+            "capex": 594000000.0,
+            "sbc": 3509000000.0,
+            "depreciation": 1200000000.0,
+            "diluted_shares": 956000000.0
+          }
+        },
+        {
+          "end": "2025-01-31",
+          "filed": "2026-03-02",
+          "accession": "0001108524-26-000060",
+          "values": {
+            "revenue": 37895000000.0,
+            "operating_income": 7205000000.0,
+            "net_income": 6197000000.0,
+            "cfo": 13092000000.0,
+            "capex": 658000000.0,
+            "sbc": 3183000000.0,
+            "depreciation": 1000000000.0,
+            "diluted_shares": 974000000.0
+          }
+        },
+        {
+          "end": "2024-01-31",
+          "filed": "2026-03-02",
+          "accession": "0001108524-26-000060",
+          "values": {
+            "revenue": 34857000000.0,
+            "operating_income": 5011000000.0,
+            "net_income": 4136000000.0,
+            "cfo": 10234000000.0,
+            "capex": 736000000.0,
+            "sbc": 2787000000.0,
+            "depreciation": 1100000000.0,
+            "diluted_shares": 984000000.0
+          }
+        },
+        {
+          "end": "2023-01-31",
+          "filed": "2025-03-05",
+          "accession": "0001108524-25-000006",
+          "values": {
+            "revenue": 31352000000.0,
+            "operating_income": 1030000000.0,
+            "net_income": 208000000.0,
+            "cfo": 7111000000.0,
+            "capex": 798000000.0,
+            "sbc": 3279000000.0,
+            "depreciation": 903000000.0,
+            "diluted_shares": 997000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-10-31",
+        "filed": "2026-12-03",
+        "accession": "0001108524-26-000260",
+        "values": {
+          "revenue": 45309000000.0,
+          "operating_income": 9204000000.0,
+          "net_income": 9610000000.0,
+          "cfo": 15068000000.0,
+          "capex": 625000000.0,
+          "sbc": 3836000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-10-31",
+        "filed": "2026-12-03",
+        "accession": "0001108524-26-000260",
+        "values": {
+          "cash": 6624000000.0,
+          "short_investments": 702000000.0,
+          "total_debt": 39295000000.0,
+          "current_debt": 0.0,
+          "noncurrent_debt": 39295000000.0,
+          "finance_leases": 560000000.0,
+          "operating_leases": 2408000000.0,
+          "operating_leases_current": 537000000.0,
+          "operating_leases_noncurrent": 1871000000.0
+        }
+      },
+      "maturities": {
+        "end": "2026-01-31",
+        "filed": "2026-03-02",
+        "accession": "0001108524-26-000060",
+        "values": {
+          "12 месяцев": 4000000000.0,
+          "Год 2": 0.0,
+          "Год 3": 4500000000.0,
+          "Год 4": 0.0,
+          "Год 5": 0.0,
+          "После 5 лет": 6000000000.0
+        }
+      }
+    },
+    "GOOGL": {
+      "name": "Alphabet Inc.",
+      "cik": 1652044,
+      "years": [
+        {
+          "end": "2025-12-31",
+          "filed": "2026-02-05",
+          "accession": "0001652044-26-000018",
+          "values": {
+            "revenue": 402836000000.0,
+            "operating_income": 129039000000.0,
+            "net_income": 132170000000.0,
+            "cfo": 164713000000.0,
+            "capex": 91447000000.0,
+            "sbc": 24953000000.0,
+            "debt_issued": 64564000000.0,
+            "diluted_shares": 12230000000.0
+          }
+        },
+        {
+          "end": "2024-12-31",
+          "filed": "2026-02-05",
+          "accession": "0001652044-26-000018",
+          "values": {
+            "revenue": 350018000000.0,
+            "operating_income": 112390000000.0,
+            "net_income": 100118000000.0,
+            "cfo": 125299000000.0,
+            "capex": 52535000000.0,
+            "sbc": 22785000000.0,
+            "debt_issued": 13589000000.0,
+            "diluted_shares": 12447000000.0
+          }
+        },
+        {
+          "end": "2023-12-31",
+          "filed": "2026-02-05",
+          "accession": "0001652044-26-000018",
+          "values": {
+            "revenue": 307394000000.0,
+            "operating_income": 84293000000.0,
+            "net_income": 73795000000.0,
+            "cfo": 101746000000.0,
+            "capex": 32251000000.0,
+            "sbc": 22460000000.0,
+            "debt_issued": 10790000000.0,
+            "diluted_shares": 12722000000.0
+          }
+        },
+        {
+          "end": "2022-12-31",
+          "filed": "2025-02-05",
+          "accession": "0001652044-25-000014",
+          "values": {
+            "revenue": 282836000000.0,
+            "operating_income": 74842000000.0,
+            "net_income": 59972000000.0,
+            "cfo": 91495000000.0,
+            "capex": 31485000000.0,
+            "sbc": 19362000000.0,
+            "debt_issued": 52872000000.0,
+            "diluted_shares": 13159000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "accession": "0001652044-26-000084",
+        "values": {
+          "revenue": 471098000000.0,
+          "operating_income": 156976000000.0,
+          "net_income": 235694000000.0,
+          "cfo": 179551000000.0,
+          "capex": 159804000000.0,
+          "sbc": 30409000000.0,
+          "debt_issued": 111784000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "accession": "0001652044-26-000084",
+        "values": {
+          "cash": 56334000000.0,
+          "cash_and_investments": 265098000000.0,
+          "short_investments": 208764000000.0,
+          "current_debt": 1016000000.0,
+          "noncurrent_debt": 125102000000.0,
+          "short_borrowings": 0.0,
+          "finance_leases": 3705000000.0,
+          "finance_leases_current": 1053000000.0,
+          "finance_leases_noncurrent": 2652000000.0,
+          "operating_leases": 20508000000.0,
+          "operating_leases_current": 3693000000.0,
+          "operating_leases_noncurrent": 16815000000.0,
+          "shares": 12294000000.0
+        }
+      },
+      "maturities": {
+        "end": "2025-12-31",
+        "filed": "2026-02-05",
+        "accession": "0001652044-26-000018",
+        "values": {
+          "12 месяцев": 2000000000.0,
+          "Год 2": 1000000000.0,
+          "Год 3": 2676000000.0,
+          "Год 4": 1764000000.0,
+          "Год 5": 5500000000.0,
+          "После 5 лет": 36145000000.0
+        }
+      }
+    },
+    "META": {
+      "name": "Meta Platforms, Inc.",
+      "cik": 1326801,
+      "years": [
+        {
+          "end": "2025-12-31",
+          "filed": "2026-01-29",
+          "accession": "0001628280-26-003942",
+          "values": {
+            "revenue": 200966000000.0,
+            "operating_income": 83276000000.0,
+            "net_income": 60458000000.0,
+            "cfo": 115800000000.0,
+            "capex": 69691000000.0,
+            "sbc": 20427000000.0,
+            "depreciation": 18616000000.0,
+            "debt_issued": 29906000000.0,
+            "diluted_shares": 2574000000.0
+          }
+        },
+        {
+          "end": "2024-12-31",
+          "filed": "2026-01-29",
+          "accession": "0001628280-26-003942",
+          "values": {
+            "revenue": 164501000000.0,
+            "operating_income": 69380000000.0,
+            "net_income": 62360000000.0,
+            "cfo": 91328000000.0,
+            "capex": 37256000000.0,
+            "sbc": 16690000000.0,
+            "depreciation": 15498000000.0,
+            "debt_issued": 10432000000.0,
+            "diluted_shares": 2614000000.0
+          }
+        },
+        {
+          "end": "2023-12-31",
+          "filed": "2026-01-29",
+          "accession": "0001628280-26-003942",
+          "values": {
+            "revenue": 134902000000.0,
+            "operating_income": 46751000000.0,
+            "net_income": 39098000000.0,
+            "cfo": 71113000000.0,
+            "capex": 27045000000.0,
+            "sbc": 14027000000.0,
+            "depreciation": 11178000000.0,
+            "debt_issued": 8455000000.0,
+            "diluted_shares": 2629000000.0
+          }
+        },
+        {
+          "end": "2022-12-31",
+          "filed": "2025-01-30",
+          "accession": "0001326801-25-000017",
+          "values": {
+            "revenue": 116609000000.0,
+            "operating_income": 28944000000.0,
+            "net_income": 23200000000.0,
+            "cfo": 50475000000.0,
+            "capex": 31186000000.0,
+            "sbc": 11992000000.0,
+            "depreciation": 8686000000.0,
+            "debt_issued": 9921000000.0,
+            "diluted_shares": 2702000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-09-30",
+        "filed": "2026-10-22",
+        "accession": "0001628280-26-066773",
+        "values": {
+          "revenue": 241605000000.0,
+          "operating_income": 79380000000.0,
+          "net_income": 75249000000.0,
+          "cfo": 133087000000.0,
+          "capex": 104438000000.0,
+          "sbc": 26943000000.0,
+          "depreciation": 24920000000.0,
+          "debt_issued": 54816000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-09-30",
+        "filed": "2026-10-22",
+        "accession": "0001628280-26-066773",
+        "values": {
+          "cash": 11222000000.0,
+          "short_investments": 71227000000.0,
+          "current_debt": 2747000000.0,
+          "noncurrent_debt": 80922000000.0,
+          "operating_leases_current": 2522000000.0,
+          "operating_leases_noncurrent": 28651000000.0
+        }
+      },
+      "maturities": {
+        "end": "2025-12-31",
+        "filed": "2026-01-29",
+        "accession": "0001628280-26-003942",
+        "values": {
+          "12 месяцев": 0.0,
+          "Год 2": 2750000000.0,
+          "Год 3": 1500000000.0,
+          "Год 4": 1000000000.0,
+          "Год 5": 5000000000.0,
+          "После 5 лет": 48750000000.0
+        }
+      }
+    },
+    "AMZN": {
+      "name": "AMAZON.COM, INC.",
+      "cik": 1018724,
+      "years": [
+        {
+          "end": "2025-12-31",
+          "filed": "2026-02-06",
+          "accession": "0001018724-26-000004",
+          "values": {
+            "revenue": 716924000000.0,
+            "operating_income": 79975000000.0,
+            "net_income": 77670000000.0,
+            "cfo": 139514000000.0,
+            "capex": 131819000000.0,
+            "sbc": 19467000000.0,
+            "depreciation": 65756000000.0,
+            "debt_issued": 15673000000.0,
+            "debt_repaid": 5021000000.0,
+            "diluted_shares": 10827000000.0
+          }
+        },
+        {
+          "end": "2024-12-31",
+          "filed": "2026-02-06",
+          "accession": "0001018724-26-000004",
+          "values": {
+            "revenue": 637959000000.0,
+            "operating_income": 68593000000.0,
+            "net_income": 59248000000.0,
+            "cfo": 115877000000.0,
+            "capex": 82999000000.0,
+            "sbc": 22011000000.0,
+            "depreciation": 52795000000.0,
+            "debt_issued": 0.0,
+            "debt_repaid": 9182000000.0,
+            "diluted_shares": 10721000000.0
+          }
+        },
+        {
+          "end": "2023-12-31",
+          "filed": "2026-02-06",
+          "accession": "0001018724-26-000004",
+          "values": {
+            "revenue": 574785000000.0,
+            "operating_income": 36852000000.0,
+            "net_income": 30425000000.0,
+            "cfo": 84946000000.0,
+            "capex": 52729000000.0,
+            "sbc": 24023000000.0,
+            "depreciation": 48663000000.0,
+            "debt_issued": 0.0,
+            "debt_repaid": 3676000000.0,
+            "diluted_shares": 10492000000.0
+          }
+        },
+        {
+          "end": "2022-12-31",
+          "filed": "2025-02-07",
+          "accession": "0001018724-25-000004",
+          "values": {
+            "revenue": 513983000000.0,
+            "operating_income": 12248000000.0,
+            "net_income": -2722000000.0,
+            "cfo": 46752000000.0,
+            "capex": 63645000000.0,
+            "sbc": 19621000000.0,
+            "depreciation": 41921000000.0,
+            "debt_issued": 21166000000.0,
+            "debt_repaid": 1258000000.0,
+            "diluted_shares": 10189000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-09-30",
+        "filed": "2026-10-30",
+        "accession": "0001018724-26-000040",
+        "values": {
+          "revenue": 797455000000.0,
+          "operating_income": 104366000000.0,
+          "net_income": 134779000000.0,
+          "cfo": 168300000000.0,
+          "capex": 215192000000.0,
+          "sbc": 19873000000.0,
+          "depreciation": 79353000000.0,
+          "debt_issued": 130027000000.0,
+          "debt_repaid": 4021000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-09-30",
+        "filed": "2026-10-30",
+        "accession": "0001018724-26-000040",
+        "values": {
+          "cash": 55783000000.0,
+          "short_investments": 58443000000.0,
+          "total_debt": 180887000000.0,
+          "current_debt": 6827000000.0,
+          "noncurrent_debt": 173125000000.0,
+          "short_borrowings": 380000000.0,
+          "finance_leases": 14495000000.0,
+          "finance_leases_current": 1866000000.0,
+          "finance_leases_noncurrent": 12629000000.0,
+          "operating_leases": 100288000000.0,
+          "operating_leases_current": 14093000000.0,
+          "operating_leases_noncurrent": 86195000000.0,
+          "preferred": 0.0,
+          "shares": 10811000000.0
+        }
+      },
+      "maturities": {
+        "end": "2025-12-31",
+        "filed": "2026-02-06",
+        "accession": "0001018724-26-000004",
+        "values": {
+          "12 месяцев": 2752000000.0,
+          "Год 2": 8832000000.0,
+          "Год 3": 4752000000.0,
+          "Год 4": 3000000000.0,
+          "Год 5": 4500000000.0,
+          "После 5 лет": 45000000000.0
+        }
+      }
+    },
+    "NVDA": {
+      "name": "NVIDIA CORP",
+      "cik": 1045810,
+      "years": [
+        {
+          "end": "2026-01-25",
+          "filed": "2026-02-25",
+          "accession": "0001045810-26-000021",
+          "values": {
+            "revenue": 215938000000.0,
+            "operating_income": 130387000000.0,
+            "net_income": 120067000000.0,
+            "cfo": 102718000000.0,
+            "capex": 6042000000.0,
+            "sbc": 6386000000.0,
+            "depreciation": 2843000000.0,
+            "debt_repaid": 0.0,
+            "diluted_shares": 24514000000.0
+          }
+        },
+        {
+          "end": "2025-01-26",
+          "filed": "2026-02-25",
+          "accession": "0001045810-26-000021",
+          "values": {
+            "revenue": 130497000000.0,
+            "operating_income": 81453000000.0,
+            "net_income": 72880000000.0,
+            "cfo": 64089000000.0,
+            "capex": 3236000000.0,
+            "sbc": 4737000000.0,
+            "depreciation": 1864000000.0,
+            "debt_repaid": 1250000000.0,
+            "diluted_shares": 24804000000.0
+          }
+        },
+        {
+          "end": "2024-01-28",
+          "filed": "2026-02-25",
+          "accession": "0001045810-26-000021",
+          "values": {
+            "revenue": 60922000000.0,
+            "operating_income": 32972000000.0,
+            "net_income": 29760000000.0,
+            "cfo": 28090000000.0,
+            "capex": 1069000000.0,
+            "sbc": 3549000000.0,
+            "depreciation": 1508000000.0,
+            "debt_repaid": 1250000000.0,
+            "diluted_shares": 24940000000.0
+          }
+        },
+        {
+          "end": "2023-01-29",
+          "filed": "2025-02-26",
+          "accession": "0001045810-25-000023",
+          "values": {
+            "revenue": 26974000000.0,
+            "operating_income": 4224000000.0,
+            "net_income": 4368000000.0,
+            "cfo": 5641000000.0,
+            "capex": 1833000000.0,
+            "sbc": 2709000000.0,
+            "depreciation": 1544000000.0,
+            "debt_repaid": 0.0,
+            "diluted_shares": 25070000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-07-26",
+        "filed": "2026-08-26",
+        "accession": "0001045810-26-000075",
+        "values": {
+          "revenue": 302970000000.0,
+          "operating_income": 197579000000.0,
+          "net_income": 192880000000.0,
+          "cfo": 134360000000.0,
+          "capex": 7354000000.0,
+          "sbc": 7241000000.0,
+          "depreciation": 3687000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-07-26",
+        "filed": "2026-08-26",
+        "accession": "0001045810-26-000075",
+        "values": {
+          "cash": 22443000000.0,
+          "short_investments": 34143000000.0,
+          "total_debt": 33366000000.0,
+          "current_debt_all": 1000000000.0,
+          "current_debt": 1000000000.0,
+          "noncurrent_debt": 32366000000.0,
+          "operating_leases": 5494000000.0,
+          "operating_leases_current": 509000000.0,
+          "operating_leases_noncurrent": 4985000000.0
+        }
+      },
+      "maturities": {
+        "end": "2026-01-25",
+        "filed": "2026-02-25",
+        "accession": "0001045810-26-000021",
+        "values": {
+          "12 месяцев": 1000000000,
+          "Год 2": 0,
+          "Год 3": 1250000000,
+          "Год 4": 0,
+          "Год 5": 1500000000,
+          "После 5 лет": 4750000000
+        }
+      }
+    },
+    "AMD": {
+      "name": "ADVANCED MICRO DEVICES INC",
+      "cik": 2488,
+      "years": [
+        {
+          "end": "2025-12-27",
+          "filed": "2026-02-04",
+          "accession": "0000002488-26-000018",
+          "values": {
+            "revenue": 34639000000.0,
+            "operating_income": 3694000000.0,
+            "net_income": 4335000000.0,
+            "cfo": 7709000000.0,
+            "capex": 974000000.0,
+            "sbc": 1638000000.0,
+            "debt_repaid": 950000000.0,
+            "diluted_shares": 1636000000.0
+          }
+        },
+        {
+          "end": "2024-12-28",
+          "filed": "2026-02-04",
+          "accession": "0000002488-26-000018",
+          "values": {
+            "revenue": 25785000000.0,
+            "operating_income": 1900000000.0,
+            "net_income": 1641000000.0,
+            "cfo": 3041000000.0,
+            "capex": 636000000.0,
+            "sbc": 1407000000.0,
+            "debt_repaid": 750000000.0,
+            "diluted_shares": 1637000000.0
+          }
+        },
+        {
+          "end": "2023-12-30",
+          "filed": "2026-02-04",
+          "accession": "0000002488-26-000018",
+          "values": {
+            "revenue": 22680000000.0,
+            "operating_income": 401000000.0,
+            "net_income": 854000000.0,
+            "cfo": 1667000000.0,
+            "capex": 546000000.0,
+            "sbc": 1384000000.0,
+            "debt_repaid": 0.0,
+            "diluted_shares": 1625000000.0
+          }
+        },
+        {
+          "end": "2022-12-31",
+          "filed": "2025-02-05",
+          "accession": "0000002488-25-000012",
+          "values": {
+            "revenue": 23601000000.0,
+            "operating_income": 1264000000.0,
+            "net_income": 1320000000.0,
+            "cfo": 3565000000.0,
+            "capex": 450000000.0,
+            "sbc": 1081000000.0,
+            "debt_repaid": 312000000.0,
+            "diluted_shares": 1571000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-09-26",
+        "filed": "2026-11-04",
+        "accession": "0000002488-26-000191",
+        "values": {
+          "revenue": 45436000000.0,
+          "operating_income": 8050000000.0,
+          "net_income": 7619000000.0,
+          "cfo": 9123000000.0,
+          "capex": 2067000000.0,
+          "sbc": 1999000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-09-26",
+        "filed": "2026-11-04",
+        "accession": "0000002488-26-000191",
+        "values": {
+          "cash": 7404000000.0,
+          "short_investments": 8372000000.0,
+          "total_debt_all": 7079000000.0,
+          "current_debt": 0.0,
+          "noncurrent_debt": 7079000000.0,
+          "operating_leases": 2132000000.0,
+          "operating_leases_current": 295000000.0,
+          "operating_leases_noncurrent": 1837000000.0,
+          "shares": 1640000000.0
+        }
+      },
+      "maturities": {
+        "end": "2025-12-27",
+        "filed": "2026-02-04",
+        "accession": "0000002488-26-000018",
+        "values": {
+          "12 месяцев": 875000000.0,
+          "Год 3": 625000000.0,
+          "Год 4": 0.0,
+          "Год 5": 750000000.0,
+          "После 5 лет": 1000000000.0
+        }
+      }
+    },
+    "AVGO": {
+      "name": "Broadcom Inc.",
+      "cik": 1730168,
+      "years": [
+        {
+          "end": "2025-11-02",
+          "filed": "2025-12-18",
+          "accession": "0001730168-25-000121",
+          "values": {
+            "revenue": 63887000000.0,
+            "operating_income": 25484000000.0,
+            "net_income": 23126000000.0,
+            "cfo": 27537000000.0,
+            "capex": 623000000.0,
+            "sbc": 7568000000.0,
+            "debt_issued": 15666000000.0,
+            "debt_repaid": 18478000000.0,
+            "diluted_shares": 4853000000.0
+          }
+        },
+        {
+          "end": "2024-11-03",
+          "filed": "2025-12-18",
+          "accession": "0001730168-25-000121",
+          "values": {
+            "revenue": 51574000000.0,
+            "operating_income": 13463000000.0,
+            "net_income": 5895000000.0,
+            "cfo": 19962000000.0,
+            "capex": 548000000.0,
+            "sbc": 5741000000.0,
+            "debt_issued": 39954000000.0,
+            "debt_repaid": 19608000000.0,
+            "diluted_shares": 4778000000.0
+          }
+        },
+        {
+          "end": "2023-10-29",
+          "filed": "2025-12-18",
+          "accession": "0001730168-25-000121",
+          "values": {
+            "revenue": 35819000000.0,
+            "operating_income": 16207000000.0,
+            "net_income": 14082000000.0,
+            "cfo": 18085000000.0,
+            "capex": 452000000.0,
+            "sbc": 2171000000.0,
+            "debt_issued": 0.0,
+            "debt_repaid": 403000000.0,
+            "diluted_shares": 4272000000.0
+          }
+        },
+        {
+          "end": "2022-10-30",
+          "filed": "2024-12-20",
+          "accession": "0001730168-24-000139",
+          "values": {
+            "revenue": 33203000000.0,
+            "operating_income": 14225000000.0,
+            "net_income": 11495000000.0,
+            "cfo": 16736000000.0,
+            "capex": 424000000.0,
+            "sbc": 1533000000.0,
+            "debt_issued": 1935000000.0,
+            "debt_repaid": 2361000000.0,
+            "diluted_shares": 4232000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-08-02",
+        "filed": "2026-09-10",
+        "accession": "0001730168-26-000080",
+        "values": {
+          "revenue": 89104000000.0,
+          "operating_income": 42814000000.0,
+          "net_income": 38265000000.0,
+          "cfo": 40653000000.0,
+          "capex": 1250000000.0,
+          "sbc": 8482000000.0,
+          "debt_issued": 9445000000.0,
+          "debt_repaid": 14166000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-08-02",
+        "filed": "2026-09-10",
+        "accession": "0001730168-26-000080",
+        "values": {
+          "cash": 23975000000.0,
+          "total_debt_all": 61079000000.0,
+          "total_debt_with_leases": 57167000000.0,
+          "total_debt": 59419000000.0,
+          "current_debt_all": 2252000000.0,
+          "current_debt": 2252000000.0,
+          "noncurrent_debt": 57167000000.0,
+          "preferred": 0.0,
+          "shares": 4774000000.0
+        }
+      },
+      "maturities": {
+        "end": "2025-11-02",
+        "filed": "2025-12-18",
+        "accession": "0001730168-25-000121",
+        "values": {
+          "12 месяцев": 3152000000.0,
+          "Год 2": 2500000000.0,
+          "Год 3": 7120000000.0,
+          "Год 4": 4655000000.0,
+          "Год 5": 6406000000.0,
+          "После 5 лет": 43287000000.0
+        }
+      }
+    },
+    "COST": {
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "cik": 909832,
+      "years": [
+        {
+          "end": "2026-08-30",
+          "filed": "2026-10-07",
+          "accession": "0000909832-26-000093",
+          "values": {
+            "revenue": 303154000000.0,
+            "operating_income": 11685000000.0,
+            "net_income": 9226000000.0,
+            "cfo": 15817000000.0,
+            "capex": 6435000000.0,
+            "sbc": 924000000.0,
+            "depreciation": 2674000000.0,
+            "debt_issued": 496000000.0,
+            "debt_repaid": 69000000.0,
+            "diluted_shares": 444427000.0
+          }
+        },
+        {
+          "end": "2025-08-31",
+          "filed": "2026-10-07",
+          "accession": "0000909832-26-000093",
+          "values": {
+            "revenue": 275235000000.0,
+            "operating_income": 10383000000.0,
+            "net_income": 8099000000.0,
+            "cfo": 13335000000.0,
+            "capex": 5498000000.0,
+            "sbc": 860000000.0,
+            "depreciation": 2426000000.0,
+            "debt_issued": 0.0,
+            "debt_repaid": 103000000.0,
+            "diluted_shares": 444803000.0
+          }
+        },
+        {
+          "end": "2024-09-01",
+          "filed": "2026-10-07",
+          "accession": "0000909832-26-000093",
+          "values": {
+            "revenue": 254453000000.0,
+            "operating_income": 9285000000.0,
+            "net_income": 7367000000.0,
+            "cfo": 11339000000.0,
+            "capex": 4710000000.0,
+            "sbc": 818000000.0,
+            "depreciation": 2237000000.0,
+            "debt_issued": 498000000.0,
+            "debt_repaid": 1077000000.0,
+            "diluted_shares": 444759000.0
+          }
+        },
+        {
+          "end": "2023-09-03",
+          "filed": "2025-10-08",
+          "accession": "0000909832-25-000101",
+          "values": {
+            "revenue": 242290000000.0,
+            "operating_income": 8114000000.0,
+            "net_income": 6292000000.0,
+            "cfo": 11068000000.0,
+            "capex": 4323000000.0,
+            "sbc": 774000000.0,
+            "depreciation": 2077000000.0,
+            "debt_issued": 0.0,
+            "debt_repaid": 75000000.0,
+            "diluted_shares": 444452000.0
+          }
+        }
+      ],
+      "trailing": null,
+      "balance": {
+        "end": "2026-08-30",
+        "filed": "2026-10-07",
+        "accession": "0000909832-26-000093",
+        "values": {
+          "cash": 20207000000.0,
+          "short_investments": 1094000000.0,
+          "current_debt": 2248000000.0,
+          "noncurrent_debt": 3914000000.0,
+          "finance_leases": 1413000000.0,
+          "finance_leases_current": 94000000.0,
+          "finance_leases_noncurrent": 1319000000.0,
+          "operating_leases": 2606000000.0,
+          "operating_leases_current": 192000000.0,
+          "operating_leases_noncurrent": 2414000000.0,
+          "preferred": 0.0,
+          "shares": 443266000.0
+        }
+      },
+      "maturities": {
+        "end": "2026-08-30",
+        "filed": "2026-10-07",
+        "accession": "0000909832-26-000093",
+        "values": {
+          "12 месяцев": 2250000000.0,
+          "Год 2": 0.0,
+          "Год 3": 136000000.0,
+          "Год 4": 1750000000.0,
+          "Год 5": 161000000.0,
+          "После 5 лет": 1878000000.0
+        }
+      }
+    },
+    "WMT": {
+      "name": "Walmart Inc.",
+      "cik": 104169,
+      "years": [
+        {
+          "end": "2026-01-31",
+          "filed": "2026-03-13",
+          "accession": "0000104169-26-000055",
+          "values": {
+            "revenue": 713163000000.0,
+            "operating_income": 29825000000.0,
+            "net_income": 21893000000.0,
+            "cfo": 41565000000.0,
+            "capex": 26642000000.0,
+            "depreciation": 14203000000.0,
+            "debt_issued": 3983000000.0,
+            "debt_repaid": 2625000000.0,
+            "diluted_shares": 8022000000.0
+          }
+        },
+        {
+          "end": "2025-01-31",
+          "filed": "2026-03-13",
+          "accession": "0000104169-26-000055",
+          "values": {
+            "revenue": 680985000000.0,
+            "operating_income": 29348000000.0,
+            "net_income": 19436000000.0,
+            "cfo": 36443000000.0,
+            "capex": 23783000000.0,
+            "depreciation": 12973000000.0,
+            "debt_issued": 0.0,
+            "debt_repaid": 3468000000.0,
+            "diluted_shares": 8081000000.0
+          }
+        },
+        {
+          "end": "2024-01-31",
+          "filed": "2026-03-13",
+          "accession": "0000104169-26-000055",
+          "values": {
+            "revenue": 648125000000.0,
+            "operating_income": 27012000000.0,
+            "net_income": 15511000000.0,
+            "cfo": 35726000000.0,
+            "capex": 20606000000.0,
+            "depreciation": 11853000000.0,
+            "debt_issued": 4967000000.0,
+            "debt_repaid": 4217000000.0,
+            "diluted_shares": 8108000000.0
+          }
+        },
+        {
+          "end": "2023-01-31",
+          "filed": "2025-03-14",
+          "accession": "0000104169-25-000021",
+          "values": {
+            "revenue": 611289000000.0,
+            "operating_income": 20428000000.0,
+            "net_income": 11680000000.0,
+            "cfo": 28841000000.0,
+            "capex": 16857000000.0,
+            "depreciation": 10945000000.0,
+            "debt_issued": 5041000000.0,
+            "debt_repaid": 2689000000.0,
+            "diluted_shares": 8202000000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-10-31",
+        "filed": "2026-11-30",
+        "accession": "0000104169-26-000174",
+        "values": {
+          "revenue": 745179000000.0,
+          "operating_income": 33354000000.0,
+          "net_income": 20878000000.0,
+          "cfo": 43549000000.0,
+          "capex": 30636000000.0,
+          "depreciation": 15504000000.0,
+          "debt_issued": 10769000000.0,
+          "debt_repaid": 3553000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-10-31",
+        "filed": "2026-11-30",
+        "accession": "0000104169-26-000174",
+        "values": {
+          "cash": 13432000000.0,
+          "total_debt_all": 45183000000.0,
+          "current_debt": 3221000000.0,
+          "noncurrent_debt": 41962000000.0,
+          "short_borrowings": 12277000000.0,
+          "finance_leases_current": 893000000.0,
+          "finance_leases_noncurrent": 5939000000.0,
+          "operating_leases_current": 1734000000.0,
+          "operating_leases_noncurrent": 15126000000.0,
+          "minority": 6245000000.0
+        }
+      },
+      "maturities": {
+        "end": "2026-01-31",
+        "filed": "2026-03-13",
+        "accession": "0000104169-26-000055",
+        "values": {
+          "12 месяцев": 3542000000.0,
+          "Год 2": 3237000000.0,
+          "Год 3": 3389000000.0,
+          "Год 4": 2143000000.0,
+          "Год 5": 2600000000.0,
+          "После 5 лет": 23255000000.0
+        }
+      }
+    },
+    "TGT": {
+      "name": "TARGET CORPORATION",
+      "cik": 27419,
+      "years": [
+        {
+          "end": "2026-01-31",
+          "filed": "2026-03-11",
+          "accession": "0000027419-26-000016",
+          "values": {
+            "revenue": 104780000000.0,
+            "operating_income": 5117000000.0,
+            "net_income": 3705000000.0,
+            "cfo": 6562000000.0,
+            "capex": 3727000000.0,
+            "sbc": 281000000.0,
+            "depreciation": 3134000000.0,
+            "debt_issued": 1984000000.0,
+            "debt_repaid": 1643000000.0,
+            "diluted_shares": 455600000.0
+          }
+        },
+        {
+          "end": "2025-02-01",
+          "filed": "2026-03-11",
+          "accession": "0000027419-26-000016",
+          "values": {
+            "revenue": 106566000000.0,
+            "operating_income": 5566000000.0,
+            "net_income": 4091000000.0,
+            "cfo": 7367000000.0,
+            "capex": 2891000000.0,
+            "sbc": 304000000.0,
+            "depreciation": 2981000000.0,
+            "debt_issued": 741000000.0,
+            "debt_repaid": 1139000000.0,
+            "diluted_shares": 461800000.0
+          }
+        },
+        {
+          "end": "2024-02-03",
+          "filed": "2026-03-11",
+          "accession": "0000027419-26-000016",
+          "values": {
+            "revenue": 107412000000.0,
+            "operating_income": 5707000000.0,
+            "net_income": 4138000000.0,
+            "cfo": 8621000000.0,
+            "capex": 4806000000.0,
+            "sbc": 251000000.0,
+            "depreciation": 2801000000.0,
+            "debt_issued": 0.0,
+            "debt_repaid": 147000000.0,
+            "diluted_shares": 462800000.0
+          }
+        },
+        {
+          "end": "2023-01-28",
+          "filed": "2025-03-12",
+          "accession": "0000027419-25-000018",
+          "values": {
+            "revenue": 109120000000.0,
+            "operating_income": 3848000000.0,
+            "net_income": 2780000000.0,
+            "cfo": 4018000000.0,
+            "capex": 5528000000.0,
+            "sbc": 220000000.0,
+            "depreciation": 2700000000.0,
+            "debt_issued": 2625000000.0,
+            "debt_repaid": 163000000.0,
+            "diluted_shares": 464700000.0
+          }
+        }
+      ],
+      "trailing": {
+        "end": "2026-10-31",
+        "filed": "2026-11-25",
+        "accession": "0000027419-26-000053",
+        "values": {
+          "revenue": 109502000000.0,
+          "operating_income": 6747000000.0,
+          "net_income": 4914000000.0,
+          "cfo": 8804000000.0,
+          "capex": 4647000000.0,
+          "sbc": 328000000.0,
+          "depreciation": 3208000000.0,
+          "debt_issued": 0.0,
+          "debt_repaid": 1145000000.0
+        }
+      },
+      "balance": {
+        "end": "2026-10-31",
+        "filed": "2026-11-25",
+        "accession": "0000027419-26-000053",
+        "values": {
+          "cash_and_investments": 4464000000.0,
+          "total_debt_with_leases": 14187000000.0,
+          "current_debt_with_leases": 1143000000.0,
+          "operating_leases_noncurrent": 3336000000.0,
+          "shares": 452734623.0
+        }
+      },
+      "maturities": {
+        "end": "2026-01-31",
+        "filed": "2026-03-11",
+        "accession": "0000027419-26-000016",
+        "values": {
+          "12 месяцев": 2000000000.0,
+          "Год 2": 97000000.0,
+          "Год 3": 581000000.0,
+          "Год 4": 1000000000.0,
+          "Год 5": 1230000000.0,
+          "После 5 лет": 9593000000.0
+        }
+      }
+    }
+  }
+}

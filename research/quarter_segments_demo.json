@@ -1,0 +1,3430 @@
+{
+  "AMZN": [
+    {
+      "end": "2026-09-30",
+      "filed": "2026-10-30",
+      "accessions": [
+        "0001018724-26-000040"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 112852000000.0,
+          "operating_income": 8723000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 45984000000.0,
+          "operating_income": 17773000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 43108000000.0,
+          "operating_income": 1580000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 126648000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 75296000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 68470000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 46492000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 45984000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 19637000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 14006000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5710000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1645000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2026-07-01"
+    },
+    {
+      "end": "2026-06-30",
+      "filed": "2026-07-31",
+      "accessions": [
+        "0001018724-26-000026"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 116177000000.0,
+          "operating_income": 9123000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 42232000000.0,
+          "operating_income": 16621000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 42197000000.0,
+          "operating_income": 1717000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 123004000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 77602000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 70432000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 46780000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 42232000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 19809000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 13730000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5794000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1829000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2026-04-01"
+    },
+    {
+      "end": "2026-03-31",
+      "filed": "2026-04-30",
+      "accessions": [
+        "0001018724-26-000014"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 104143000000.0,
+          "operating_income": 8267000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 39789000000.0,
+          "operating_income": 1424000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 37587000000.0,
+          "operating_income": 14161000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 110215000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 71304000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 64254000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 41578000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 37587000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 17243000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 13427000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5785000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1645000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2026-01-01"
+    },
+    {
+      "end": "2025-12-31",
+      "filed": "2026-02-06",
+      "accessions": [
+        "0001018724-26-000004",
+        "0001018724-25-000123"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 127083000000.0,
+          "operating_income": 11472000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 50724000000.0,
+          "operating_income": 1040000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 35579000000.0,
+          "operating_income": 12465000000.0
+        }
+      ],
+      "products": [],
+      "start": "2025-10-01"
+    },
+    {
+      "end": "2025-09-30",
+      "filed": "2025-10-31",
+      "accessions": [
+        "0001018724-25-000123"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 106267000000.0,
+          "operating_income": 4789000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 40896000000.0,
+          "operating_income": 1199000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 33006000000.0,
+          "operating_income": 11434000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 106111000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 74058000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 67407000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 42486000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 33006000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 17703000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 12574000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5578000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1415000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-07-01"
+    },
+    {
+      "end": "2025-06-30",
+      "filed": "2025-08-01",
+      "accessions": [
+        "0001018724-25-000086"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 100068000000.0,
+          "operating_income": 7517000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 36761000000.0,
+          "operating_income": 1494000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 30873000000.0,
+          "operating_income": 10160000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 99456000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 68246000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 61485000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 40348000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 30873000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 15694000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 12208000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5595000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1499000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-04-01"
+    },
+    {
+      "end": "2025-03-31",
+      "filed": "2025-05-02",
+      "accessions": [
+        "0001018724-25-000036"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 92887000000.0,
+          "operating_income": 5841000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 33513000000.0,
+          "operating_income": 1017000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 29267000000.0,
+          "operating_income": 11547000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 91697000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 63970000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 57407000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 36512000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 29267000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 13921000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 11715000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5533000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1312000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-01-01"
+    },
+    {
+      "end": "2024-12-31",
+      "filed": "2025-02-07",
+      "accessions": [
+        "0001018724-25-000004",
+        "0001018724-24-000161"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 115586000000.0,
+          "operating_income": 9256000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 43420000000.0,
+          "operating_income": 1315000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 28786000000.0,
+          "operating_income": 10632000000.0
+        }
+      ],
+      "products": [],
+      "start": "2024-10-01"
+    },
+    {
+      "end": "2024-09-30",
+      "filed": "2024-11-01",
+      "accessions": [
+        "0001018724-24-000161"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 95537000000.0,
+          "operating_income": 5663000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 35888000000.0,
+          "operating_income": 1301000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 27452000000.0,
+          "operating_income": 10447000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 91276000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 67601000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 61411000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 37864000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 27452000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 14331000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 11278000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5228000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1313000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-07-01"
+    },
+    {
+      "end": "2024-06-30",
+      "filed": "2024-08-02",
+      "accessions": [
+        "0001018724-24-000130"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 90033000000.0,
+          "operating_income": 5065000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 31663000000.0,
+          "operating_income": 273000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 26281000000.0,
+          "operating_income": 9334000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 86408000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 61569000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 55392000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 36201000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 26281000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 12771000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 10866000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5206000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1260000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-04-01"
+    },
+    {
+      "end": "2024-03-31",
+      "filed": "2024-05-01",
+      "accessions": [
+        "0001018724-24-000083"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 86341000000.0,
+          "operating_income": 4983000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 31935000000.0,
+          "operating_income": 903000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 25037000000.0,
+          "operating_income": 9421000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 82398000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 60915000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 54670000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 34596000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 25037000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 11824000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 10722000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5202000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1262000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-01-01"
+    },
+    {
+      "end": "2023-12-31",
+      "filed": "2024-02-02",
+      "accessions": [
+        "0001018724-24-000008",
+        "0001018724-23-000018"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 105514000000.0,
+          "operating_income": 6461000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 40243000000.0,
+          "operating_income": -419000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 24204000000.0,
+          "operating_income": 7167000000.0
+        }
+      ],
+      "products": [],
+      "start": "2023-10-01"
+    },
+    {
+      "end": "2023-09-30",
+      "filed": "2023-10-27",
+      "accessions": [
+        "0001018724-23-000018"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 87887000000.0,
+          "operating_income": 4307000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 32137000000.0,
+          "operating_income": -95000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 23059000000.0,
+          "operating_income": 6976000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 79912000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 63171000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 57267000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 34342000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 23059000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 12060000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 10170000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 4959000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1226000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2023-07-01"
+    },
+    {
+      "end": "2023-06-30",
+      "filed": "2023-08-04",
+      "accessions": [
+        "0001018724-23-000012"
+      ],
+      "segments": [
+        {
+          "key": "amzn:NorthAmericaSegmentMember",
+          "name": "North America Segment",
+          "revenue": 82546000000.0,
+          "operating_income": 3211000000.0
+        },
+        {
+          "key": "amzn:InternationalSegmentMember",
+          "name": "International Segment",
+          "revenue": 29697000000.0,
+          "operating_income": -895000000.0
+        },
+        {
+          "key": "amzn:AmazonWebServicesSegmentMember",
+          "name": "Amazon Web Services Segment",
+          "revenue": 22140000000.0,
+          "operating_income": 5365000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceMember",
+          "name": "Service",
+          "revenue": 75351000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 59032000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OnlineStoresMember",
+          "name": "Online Stores",
+          "revenue": 52966000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:ThirdPartySellerServicesMember",
+          "name": "Third Party Seller Services",
+          "revenue": 32332000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AmazonWebServicesMember",
+          "name": "Amazon Web Services",
+          "revenue": 22140000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:AdvertisingServicesMember",
+          "name": "Advertising Services",
+          "revenue": 10683000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:SubscriptionServicesMember",
+          "name": "Subscription Services",
+          "revenue": 9894000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:PhysicalStoresMember",
+          "name": "Physical Stores",
+          "revenue": 5024000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "amzn:OtherServicesMember",
+          "name": "Other Services",
+          "revenue": 1344000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2023-04-01"
+    }
+  ],
+  "MSFT": [
+    {
+      "end": "2026-09-30",
+      "filed": "2026-10-28",
+      "accessions": [
+        "0001193125-26-436133"
+      ],
+      "segments": [
+        {
+          "key": "msft:AgentsAndInfraMember",
+          "name": "Agents And Infra",
+          "revenue": 76795000000.0,
+          "operating_income": 40558000000.0
+        },
+        {
+          "key": "msft:DevicesAndConsumerMember",
+          "name": "Devices And Consumer",
+          "revenue": 15484000000.0,
+          "operating_income": 5357000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 77648000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:AzureMember",
+          "name": "Azure",
+          "revenue": 33165000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveCloudMember",
+          "name": "Microsoft Three Six Five Cloud",
+          "revenue": 27778000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 14631000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ProductivityAndServerLicensingMember",
+          "name": "Productivity And Server Licensing",
+          "revenue": 8407000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndAdvertisingMember",
+          "name": "Search And Advertising",
+          "revenue": 6554000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:XBOXMember",
+          "name": "XBOX",
+          "revenue": 5379000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:IndustrySolutionsMember",
+          "name": "Industry Solutions",
+          "revenue": 5337000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsOEMAndDevicesMember",
+          "name": "Windows OEM And Devices",
+          "revenue": 3551000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:FrontierAndSupportServicesMember",
+          "name": "Frontier And Support Services",
+          "revenue": 2108000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2026-07-01"
+    },
+    {
+      "end": "2026-06-30",
+      "filed": "2026-07-29",
+      "accessions": [
+        "0001193125-26-323660",
+        "0001193125-26-191507"
+      ],
+      "segments": [
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 39306000000.0,
+          "operating_income": 15955000000.0
+        },
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 37847000000.0,
+          "operating_income": 21900000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 12854000000.0,
+          "operating_income": 2748000000.0
+        }
+      ],
+      "products": [],
+      "start": "2026-04-01"
+    },
+    {
+      "end": "2026-03-31",
+      "filed": "2026-04-29",
+      "accessions": [
+        "0001193125-26-191507"
+      ],
+      "segments": [
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 35013000000.0,
+          "operating_income": 20973000000.0
+        },
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 34681000000.0,
+          "operating_income": 13753000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 13192000000.0,
+          "operating_income": 3672000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 67797000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 32592000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveCommercialProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Commercial Products And Cloud Services",
+          "revenue": 25593000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 15089000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 5341000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 4832000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsAndDevicesMember",
+          "name": "Windows And Devices",
+          "revenue": 4041000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAdvertisingMember",
+          "name": "Search Advertising",
+          "revenue": 3808000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveConsumerProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Consumer Products And Cloud Services",
+          "revenue": 2297000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 2292000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 2087000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 3000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2026-01-01"
+    },
+    {
+      "end": "2025-12-31",
+      "filed": "2026-01-28",
+      "accessions": [
+        "0001193125-26-027207"
+      ],
+      "segments": [
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 34116000000.0,
+          "operating_income": 20599000000.0
+        },
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 32907000000.0,
+          "operating_income": 13873000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 14250000000.0,
+          "operating_income": 3803000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 64822000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 30865000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveCommercialProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Commercial Products And Cloud Services",
+          "revenue": 24524000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 16451000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 5958000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 5082000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsAndDevicesMember",
+          "name": "Windows And Devices",
+          "revenue": 4479000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3812000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveConsumerProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Consumer Products And Cloud Services",
+          "revenue": 2305000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 2204000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 2038000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 6000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-10-01"
+    },
+    {
+      "end": "2025-09-30",
+      "filed": "2025-10-29",
+      "accessions": [
+        "0001193125-25-256321"
+      ],
+      "segments": [
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 33020000000.0,
+          "operating_income": 20407000000.0
+        },
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 30897000000.0,
+          "operating_income": 13391000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 13756000000.0,
+          "operating_income": 4163000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 61751000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 28872000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveCommercialProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Commercial Products And Cloud Services",
+          "revenue": 23966000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 15922000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 5508000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 4714000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsAndDevicesMember",
+          "name": "Windows And Devices",
+          "revenue": 4551000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3697000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveConsumerProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Consumer Products And Cloud Services",
+          "revenue": 2204000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 2136000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 2022000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 3000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-07-01"
+    },
+    {
+      "end": "2025-06-30",
+      "filed": "2025-07-30",
+      "accessions": [
+        "0000950170-25-100235",
+        "0000950170-25-061046"
+      ],
+      "segments": [
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 33112000000.0,
+          "operating_income": 18993000000.0
+        },
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 29878000000.0,
+          "operating_income": 12140000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 13451000000.0,
+          "operating_income": 3190000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 59305000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 27878000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveCommercialProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Commercial Products And Cloud Services",
+          "revenue": 24318000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 17136000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 5532000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 4622000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsAndDevicesMember",
+          "name": "Windows And Devices",
+          "revenue": 4329000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3591000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 2136000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveConsumerProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Consumer Products And Cloud Services",
+          "revenue": 2035000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 1994000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 6000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-04-01"
+    },
+    {
+      "end": "2025-03-31",
+      "filed": "2025-04-30",
+      "accessions": [
+        "0000950170-25-061046"
+      ],
+      "segments": [
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 29944000000.0,
+          "operating_income": 17379000000.0
+        },
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 26751000000.0,
+          "operating_income": 11095000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 13371000000.0,
+          "operating_income": 3526000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 54747000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 24761000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveCommercialProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Commercial Products And Cloud Services",
+          "revenue": 21883000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 15319000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 5721000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 4311000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsAndDevicesMember",
+          "name": "Windows And Devices",
+          "revenue": 4144000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3504000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 1946000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 1929000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveConsumerProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Consumer Products And Cloud Services",
+          "revenue": 1821000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 46000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-01-01"
+    },
+    {
+      "end": "2024-12-31",
+      "filed": "2025-01-29",
+      "accessions": [
+        "0000950170-25-010491"
+      ],
+      "segments": [
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 29437000000.0,
+          "operating_income": 16885000000.0
+        },
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 25544000000.0,
+          "operating_income": 10851000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 14651000000.0,
+          "operating_income": 3917000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 53413000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 23641000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveCommercialProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Commercial Products And Cloud Services",
+          "revenue": 21117000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 16219000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 6581000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 4587000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsAndDevicesMember",
+          "name": "Windows And Devices",
+          "revenue": 4512000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3558000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 1913000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 1892000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveConsumerProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Consumer Products And Cloud Services",
+          "revenue": 1821000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 10000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-10-01"
+    },
+    {
+      "end": "2024-09-30",
+      "filed": "2024-10-30",
+      "accessions": [
+        "0000950170-24-118967"
+      ],
+      "segments": [
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 28317000000.0,
+          "operating_income": 16516000000.0
+        },
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 24092000000.0,
+          "operating_income": 10503000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 13176000000.0,
+          "operating_income": 3533000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 50313000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 22155000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveCommercialProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Commercial Products And Cloud Services",
+          "revenue": 20449000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 15272000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 5621000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsAndDevicesMember",
+          "name": "Windows And Devices",
+          "revenue": 4329000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 4292000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3225000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 1928000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 1849000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:MicrosoftThreeSixFiveConsumerProductsAndCloudServicesMember",
+          "name": "Microsoft Three Six Five Consumer Products And Cloud Services",
+          "revenue": 1727000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 10000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-07-01"
+    },
+    {
+      "end": "2024-06-30",
+      "filed": "2024-07-30",
+      "accessions": [
+        "0000950170-24-087843",
+        "0000950170-24-048288"
+      ],
+      "segments": [
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 28515000000.0,
+          "operating_income": 12859000000.0
+        },
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 20317000000.0,
+          "operating_income": 10143000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 15895000000.0,
+          "operating_income": 4923000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 51510000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 26633000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OfficeProductsAndCloudServicesMember",
+          "name": "Office Products And Cloud Services",
+          "revenue": 14347000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 13217000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsMember",
+          "name": "Windows",
+          "revenue": 6486000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 5022000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 4251000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3169000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 1872000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 1719000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DevicesMember",
+          "name": "Devices",
+          "revenue": 1216000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 12000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-04-01"
+    },
+    {
+      "end": "2024-03-31",
+      "filed": "2024-04-25",
+      "accessions": [
+        "0000950170-24-048288"
+      ],
+      "segments": [
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 26708000000.0,
+          "operating_income": 12513000000.0
+        },
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 19570000000.0,
+          "operating_income": 10143000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 15580000000.0,
+          "operating_income": 4925000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 44778000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 24832000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 17080000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OfficeProductsAndCloudServicesMember",
+          "name": "Office Products And Cloud Services",
+          "revenue": 13911000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsMember",
+          "name": "Windows",
+          "revenue": 5929000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 5451000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 4013000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3134000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 1861000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 1646000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DevicesMember",
+          "name": "Devices",
+          "revenue": 1067000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 14000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-01-01"
+    },
+    {
+      "end": "2023-12-31",
+      "filed": "2024-01-30",
+      "accessions": [
+        "0000950170-24-008814"
+      ],
+      "segments": [
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 25880000000.0,
+          "operating_income": 12461000000.0
+        },
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 19249000000.0,
+          "operating_income": 10284000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 16891000000.0,
+          "operating_income": 4287000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 43079000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 23953000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 18941000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OfficeProductsAndCloudServicesMember",
+          "name": "Office Products And Cloud Services",
+          "revenue": 13477000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 7111000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsMember",
+          "name": "Windows",
+          "revenue": 5262000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 4195000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3220000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 1917000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsProductsAndCloudServicesMember",
+          "name": "Dynamics Products And Cloud Services",
+          "revenue": 1576000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DevicesMember",
+          "name": "Devices",
+          "revenue": 1298000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 11000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2023-10-01"
+    },
+    {
+      "end": "2023-09-30",
+      "filed": "2023-10-24",
+      "accessions": [
+        "0000950170-23-054855"
+      ],
+      "segments": [
+        {
+          "key": "msft:IntelligentCloudMember",
+          "name": "Intelligent Cloud",
+          "revenue": 24259000000.0,
+          "operating_income": 11751000000.0
+        },
+        {
+          "key": "msft:ProductivityAndBusinessProcessesMember",
+          "name": "Productivity And Business Processes",
+          "revenue": 18592000000.0,
+          "operating_income": 9970000000.0
+        },
+        {
+          "key": "msft:MorePersonalComputingMember",
+          "name": "More Personal Computing",
+          "revenue": 13666000000.0,
+          "operating_income": 5174000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "us-gaap:ServiceOtherMember",
+          "name": "Service Other",
+          "revenue": 40982000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:ServerProductsAndCloudServicesMember",
+          "name": "Server Products And Cloud Services",
+          "revenue": 22308000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "us-gaap:ProductMember",
+          "name": "Product",
+          "revenue": 15535000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OfficeProductsAndCloudServicesMember",
+          "name": "Office Products And Cloud Services",
+          "revenue": 13140000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:WindowsMember",
+          "name": "Windows",
+          "revenue": 5567000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:GamingMember",
+          "name": "Gaming",
+          "revenue": 3919000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:LinkedInCorporationMember",
+          "name": "Linked In Corporation",
+          "revenue": 3913000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:SearchAndNewsAdvertisingMember",
+          "name": "Search And News Advertising",
+          "revenue": 3053000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:EnterpriseAndPartnerServicesMember",
+          "name": "Enterprise And Partner Services",
+          "revenue": 1944000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DynamicsMember",
+          "name": "Dynamics",
+          "revenue": 1540000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:DevicesMember",
+          "name": "Devices",
+          "revenue": 1125000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "msft:OtherProductsAndServicesMember",
+          "name": "Other Products And Services",
+          "revenue": 8000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2023-07-01"
+    }
+  ],
+  "ORCL": [
+    {
+      "end": "2026-08-31",
+      "filed": "2026-09-11",
+      "accessions": [
+        "0001193125-26-389274"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndSoftwareBusinessMember",
+          "name": "Cloud And Software Business",
+          "revenue": 17157000000.0,
+          "operating_income": 9358000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1414000000.0,
+          "operating_income": 445000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 774000000.0,
+          "operating_income": 452000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudRevenuesMember",
+          "name": "Cloud Revenues",
+          "revenue": 11607000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudInfrastructureMember",
+          "name": "Cloud Infrastructure",
+          "revenue": 7388000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareRevenuesMember",
+          "name": "Software Revenues",
+          "revenue": 5550000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareSupportMember",
+          "name": "Software Support",
+          "revenue": 4895000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudApplicationsMember",
+          "name": "Cloud Applications",
+          "revenue": 4219000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareLicenseMember",
+          "name": "Software License",
+          "revenue": 655000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2026-06-01"
+    },
+    {
+      "end": "2026-05-31",
+      "filed": "2026-06-22",
+      "accessions": [
+        "0001193125-26-277521",
+        "0001193125-26-101045"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndSoftwareBusinessMember",
+          "name": "Cloud And Software Business",
+          "revenue": 16737000000.0,
+          "operating_income": 9894000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1523000000.0,
+          "operating_income": 456000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 924000000.0,
+          "operating_income": 573000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudRevenuesMember",
+          "name": "Cloud Revenues",
+          "revenue": 9913000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareRevenuesMember",
+          "name": "Software Revenues",
+          "revenue": 6824000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudInfrastructureMember",
+          "name": "Cloud Infrastructure",
+          "revenue": 5787000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareSupportMember",
+          "name": "Software Support",
+          "revenue": 4943000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudApplicationsMember",
+          "name": "Cloud Applications",
+          "revenue": 4126000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareLicenseMember",
+          "name": "Software License",
+          "revenue": 1881000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2026-03-01"
+    },
+    {
+      "end": "2026-02-28",
+      "filed": "2026-03-11",
+      "accessions": [
+        "0001193125-26-101045"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndSoftwareBusinessMember",
+          "name": "Cloud And Software Business",
+          "revenue": 15033000000.0,
+          "operating_income": 8707000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1443000000.0,
+          "operating_income": 400000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 714000000.0,
+          "operating_income": 485000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudRevenuesMember",
+          "name": "Cloud Revenues",
+          "revenue": 8914000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareRevenuesMember",
+          "name": "Software Revenues",
+          "revenue": 6119000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareSupportMember",
+          "name": "Software Support",
+          "revenue": 4969000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudInfrastructureMember",
+          "name": "Cloud Infrastructure",
+          "revenue": 4888000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudApplicationsMember",
+          "name": "Cloud Applications",
+          "revenue": 4026000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareLicenseMember",
+          "name": "Software License",
+          "revenue": 1150000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-12-01"
+    },
+    {
+      "end": "2025-11-30",
+      "filed": "2025-12-11",
+      "accessions": [
+        "0001193125-25-315925"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndSoftwareBusinessMember",
+          "name": "Cloud And Software Business",
+          "revenue": 13854000000.0,
+          "operating_income": 8177000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1428000000.0,
+          "operating_income": 344000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 776000000.0,
+          "operating_income": 512000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudRevenuesMember",
+          "name": "Cloud Revenues",
+          "revenue": 7977000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareRevenuesMember",
+          "name": "Software Revenues",
+          "revenue": 5877000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareSupportMember",
+          "name": "Software Support",
+          "revenue": 4938000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudInfrastructureMember",
+          "name": "Cloud Infrastructure",
+          "revenue": 4079000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudApplicationsMember",
+          "name": "Cloud Applications",
+          "revenue": 3898000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareLicenseMember",
+          "name": "Software License",
+          "revenue": 939000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-09-01"
+    },
+    {
+      "end": "2025-08-31",
+      "filed": "2025-09-10",
+      "accessions": [
+        "0001193125-25-200095"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndSoftwareBusinessMember",
+          "name": "Cloud And Software Business",
+          "revenue": 12907000000.0,
+          "operating_income": 7691000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1349000000.0,
+          "operating_income": 332000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 670000000.0,
+          "operating_income": 447000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudRevenuesMember",
+          "name": "Cloud Revenues",
+          "revenue": 7186000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareRevenuesMember",
+          "name": "Software Revenues",
+          "revenue": 5721000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareSupportMember",
+          "name": "Software Support",
+          "revenue": 4955000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudApplicationsMember",
+          "name": "Cloud Applications",
+          "revenue": 3839000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudInfrastructureMember",
+          "name": "Cloud Infrastructure",
+          "revenue": 3347000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:SoftwareLicenseMember",
+          "name": "Software License",
+          "revenue": 766000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-06-01"
+    },
+    {
+      "end": "2025-05-31",
+      "filed": "2025-06-18",
+      "accessions": [
+        "0000950170-25-087926",
+        "0000950170-25-037143"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndLicenseBusinessMember",
+          "name": "Cloud And License Business",
+          "revenue": 13705000000.0,
+          "operating_income": 8549000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1348000000.0,
+          "operating_income": 282000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 850000000.0,
+          "operating_income": 532000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudServicesAndLicenseSupportMember",
+          "name": "Cloud Services And License Support",
+          "revenue": 11698000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudServicesMember",
+          "name": "Cloud Services",
+          "revenue": 6737000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:InfrastructureCloudServicesAndLicenseSupportMember",
+          "name": "Infrastructure Cloud Services And License Support",
+          "revenue": 6678000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:ApplicationsCloudServicesAndLicenseSupportMember",
+          "name": "Applications Cloud Services And License Support",
+          "revenue": 5020000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:LicenseSupportMember",
+          "name": "License Support",
+          "revenue": 4961000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2025-03-01"
+    },
+    {
+      "end": "2025-02-28",
+      "filed": "2025-03-11",
+      "accessions": [
+        "0000950170-25-037143"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndLicenseBusinessMember",
+          "name": "Cloud And License Business",
+          "revenue": 12136000000.0,
+          "operating_income": 7629000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1291000000.0,
+          "operating_income": 262000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 703000000.0,
+          "operating_income": 450000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudServicesAndLicenseSupportMember",
+          "name": "Cloud Services And License Support",
+          "revenue": 11007000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudServicesMember",
+          "name": "Cloud Services",
+          "revenue": 6210000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:InfrastructureCloudServicesAndLicenseSupportMember",
+          "name": "Infrastructure Cloud Services And License Support",
+          "revenue": 6196000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:ApplicationsCloudServicesAndLicenseSupportMember",
+          "name": "Applications Cloud Services And License Support",
+          "revenue": 4811000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:LicenseSupportMember",
+          "name": "License Support",
+          "revenue": 4797000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-12-01"
+    },
+    {
+      "end": "2024-11-30",
+      "filed": "2024-12-10",
+      "accessions": [
+        "0000950170-24-134973"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndLicenseBusinessMember",
+          "name": "Cloud And License Business",
+          "revenue": 12001000000.0,
+          "operating_income": 7558000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1330000000.0,
+          "operating_income": 250000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 728000000.0,
+          "operating_income": 498000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudServicesAndLicenseSupportMember",
+          "name": "Cloud Services And License Support",
+          "revenue": 10806000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:InfrastructureCloudServicesAndLicenseSupportMember",
+          "name": "Infrastructure Cloud Services And License Support",
+          "revenue": 6022000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudServicesMember",
+          "name": "Cloud Services",
+          "revenue": 5937000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:LicenseSupportMember",
+          "name": "License Support",
+          "revenue": 4869000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:ApplicationsCloudServicesAndLicenseSupportMember",
+          "name": "Applications Cloud Services And License Support",
+          "revenue": 4784000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-09-01"
+    },
+    {
+      "end": "2024-08-31",
+      "filed": "2024-09-10",
+      "accessions": [
+        "0000950170-24-104905"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndLicenseBusinessMember",
+          "name": "Cloud And License Business",
+          "revenue": 11389000000.0,
+          "operating_income": 7196000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1263000000.0,
+          "operating_income": 197000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 655000000.0,
+          "operating_income": 438000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudServicesAndLicenseSupportMember",
+          "name": "Cloud Services And License Support",
+          "revenue": 10519000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:InfrastructureCloudServicesAndLicenseSupportMember",
+          "name": "Infrastructure Cloud Services And License Support",
+          "revenue": 5750000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudServicesMember",
+          "name": "Cloud Services",
+          "revenue": 5623000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:LicenseSupportMember",
+          "name": "License Support",
+          "revenue": 4896000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:ApplicationsCloudServicesAndLicenseSupportMember",
+          "name": "Applications Cloud Services And License Support",
+          "revenue": 4769000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-06-01"
+    },
+    {
+      "end": "2024-05-31",
+      "filed": "2024-06-20",
+      "accessions": [
+        "0000950170-24-075605",
+        "0000950170-24-029904"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndLicenseBusinessMember",
+          "name": "Cloud And License Business",
+          "revenue": 12072000000.0,
+          "operating_income": 7894000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1373000000.0,
+          "operating_income": 289000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 842000000.0,
+          "operating_income": 534000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudServicesAndLicenseSupportMember",
+          "name": "Cloud Services And License Support",
+          "revenue": 10234000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:InfrastructureCloudServicesAndLicenseSupportMember",
+          "name": "Infrastructure Cloud Services And License Support",
+          "revenue": 5591000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudServicesMember",
+          "name": "Cloud Services",
+          "revenue": 5310000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:LicenseSupportMember",
+          "name": "License Support",
+          "revenue": 4924000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:ApplicationsCloudServicesAndLicenseSupportMember",
+          "name": "Applications Cloud Services And License Support",
+          "revenue": 4643000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2024-03-01"
+    },
+    {
+      "end": "2024-02-29",
+      "filed": "2024-03-12",
+      "accessions": [
+        "0000950170-24-029904"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndLicenseBusinessMember",
+          "name": "Cloud And License Business",
+          "revenue": 11219000000.0,
+          "operating_income": 7173000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1307000000.0,
+          "operating_income": 187000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 754000000.0,
+          "operating_income": 474000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudServicesAndLicenseSupportMember",
+          "name": "Cloud Services And License Support",
+          "revenue": 9963000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:InfrastructureCloudServicesAndLicenseSupportMember",
+          "name": "Infrastructure Cloud Services And License Support",
+          "revenue": 5379000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudServicesMember",
+          "name": "Cloud Services",
+          "revenue": 5054000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:LicenseSupportMember",
+          "name": "License Support",
+          "revenue": 4909000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:ApplicationsCloudServicesAndLicenseSupportMember",
+          "name": "Applications Cloud Services And License Support",
+          "revenue": 4584000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2023-12-01"
+    },
+    {
+      "end": "2023-11-30",
+      "filed": "2023-12-12",
+      "accessions": [
+        "0000950170-23-069682"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndLicenseBusinessMember",
+          "name": "Cloud And License Business",
+          "revenue": 10817000000.0,
+          "operating_income": 6915000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1368000000.0,
+          "operating_income": 202000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 756000000.0,
+          "operating_income": 474000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudServicesAndLicenseSupportMember",
+          "name": "Cloud Services And License Support",
+          "revenue": 9639000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:InfrastructureCloudServicesAndLicenseSupportMember",
+          "name": "Infrastructure Cloud Services And License Support",
+          "revenue": 5165000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:LicenseSupportMember",
+          "name": "License Support",
+          "revenue": 4864000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudServicesMember",
+          "name": "Cloud Services",
+          "revenue": 4775000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:ApplicationsCloudServicesAndLicenseSupportMember",
+          "name": "Applications Cloud Services And License Support",
+          "revenue": 4474000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2023-09-01"
+    },
+    {
+      "end": "2023-08-31",
+      "filed": "2023-09-12",
+      "accessions": [
+        "0000950170-23-047713"
+      ],
+      "segments": [
+        {
+          "key": "orcl:CloudAndLicenseBusinessMember",
+          "name": "Cloud And License Business",
+          "revenue": 10356000000.0,
+          "operating_income": 6532000000.0
+        },
+        {
+          "key": "orcl:ServicesBusinessMember",
+          "name": "Services Business",
+          "revenue": 1383000000.0,
+          "operating_income": 238000000.0
+        },
+        {
+          "key": "orcl:HardwareBusinessMember",
+          "name": "Hardware Business",
+          "revenue": 714000000.0,
+          "operating_income": 433000000.0
+        }
+      ],
+      "products": [
+        {
+          "key": "orcl:CloudServicesAndLicenseSupportMember",
+          "name": "Cloud Services And License Support",
+          "revenue": 9547000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:InfrastructureCloudServicesAndLicenseSupportMember",
+          "name": "Infrastructure Cloud Services And License Support",
+          "revenue": 5076000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:LicenseSupportMember",
+          "name": "License Support",
+          "revenue": 4912000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:CloudServicesMember",
+          "name": "Cloud Services",
+          "revenue": 4635000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "orcl:ApplicationsCloudServicesAndLicenseSupportMember",
+          "name": "Applications Cloud Services And License Support",
+          "revenue": 4471000000.0,
+          "operating_income": null
+        }
+      ],
+      "start": "2023-06-01"
+    }
+  ],
+  "WMT": [
+    {
+      "end": "2026-10-31",
+      "filed": "2026-11-30",
+      "accessions": [
+        "0000104169-26-000174"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSMember",
+          "name": "Walmart US",
+          "revenue": 124969000000.0,
+          "operating_income": 6324000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalMember",
+          "name": "Walmart International",
+          "revenue": 35876000000.0,
+          "operating_income": 1628000000.0
+        },
+        {
+          "key": "wmt:SamsClubUSMember",
+          "name": "Sams Club US",
+          "revenue": 25912000000.0,
+          "operating_income": 547000000.0
+        }
+      ],
+      "products": [],
+      "start": "2026-08-01"
+    },
+    {
+      "end": "2026-07-31",
+      "filed": "2026-08-28",
+      "accessions": [
+        "0000104169-26-000154"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSMember",
+          "name": "Walmart US",
+          "revenue": 125189000000.0,
+          "operating_income": 8120000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalMember",
+          "name": "Walmart International",
+          "revenue": 35198000000.0,
+          "operating_income": 1439000000.0
+        },
+        {
+          "key": "wmt:SamsClubUSMember",
+          "name": "Sams Club US",
+          "revenue": 25713000000.0,
+          "operating_income": 678000000.0
+        }
+      ],
+      "products": [],
+      "start": "2026-05-01"
+    },
+    {
+      "end": "2026-04-30",
+      "filed": "2026-05-29",
+      "accessions": [
+        "0000104169-26-000102"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSMember",
+          "name": "Walmart US",
+          "revenue": 117169000000.0,
+          "operating_income": 5897000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalMember",
+          "name": "Walmart International",
+          "revenue": 35110000000.0,
+          "operating_income": 1602000000.0
+        },
+        {
+          "key": "wmt:SamsClubUSMember",
+          "name": "Sams Club US",
+          "revenue": 23405000000.0,
+          "operating_income": 674000000.0
+        }
+      ],
+      "products": [],
+      "start": "2026-02-01"
+    },
+    {
+      "end": "2026-01-31",
+      "filed": "2026-03-13",
+      "accessions": [
+        "0000104169-26-000055",
+        "0000104169-25-000191"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSMember",
+          "name": "Walmart US",
+          "revenue": 129223000000.0,
+          "operating_income": 6953000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalMember",
+          "name": "Walmart International",
+          "revenue": 35927000000.0,
+          "operating_income": 1910000000.0
+        },
+        {
+          "key": "wmt:SamsClubUSMember",
+          "name": "Sams Club US",
+          "revenue": 23763000000.0,
+          "operating_income": 596000000.0
+        }
+      ],
+      "products": [],
+      "start": "2025-11-01"
+    },
+    {
+      "end": "2025-10-31",
+      "filed": "2025-12-03",
+      "accessions": [
+        "0000104169-25-000191"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSMember",
+          "name": "Walmart US",
+          "revenue": 120678000000.0,
+          "operating_income": 5780000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalMember",
+          "name": "Walmart International",
+          "revenue": 33541000000.0,
+          "operating_income": 702000000.0
+        },
+        {
+          "key": "wmt:SamsClubUSMember",
+          "name": "Sams Club US",
+          "revenue": 23550000000.0,
+          "operating_income": 671000000.0
+        }
+      ],
+      "products": [],
+      "start": "2025-08-01"
+    },
+    {
+      "end": "2025-07-31",
+      "filed": "2025-08-29",
+      "accessions": [
+        "0000104169-25-000137"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSMember",
+          "name": "Walmart US",
+          "revenue": 120911000000.0,
+          "operating_income": 6720000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalMember",
+          "name": "Walmart International",
+          "revenue": 31201000000.0,
+          "operating_income": 1227000000.0
+        },
+        {
+          "key": "wmt:SamsClubUSMember",
+          "name": "Sams Club US",
+          "revenue": 23638000000.0,
+          "operating_income": 489000000.0
+        }
+      ],
+      "products": [],
+      "start": "2025-05-01"
+    },
+    {
+      "end": "2025-04-30",
+      "filed": "2025-06-06",
+      "accessions": [
+        "0000104169-25-000090"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSMember",
+          "name": "Walmart US",
+          "revenue": 112163000000.0,
+          "operating_income": 5705000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalMember",
+          "name": "Walmart International",
+          "revenue": 29754000000.0,
+          "operating_income": 1264000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalSegmentMember",
+          "name": "Walmart International Segment",
+          "revenue": 29754000000.0,
+          "operating_income": null
+        },
+        {
+          "key": "wmt:SamsClubUSMember",
+          "name": "Sams Club US",
+          "revenue": 22064000000.0,
+          "operating_income": 686000000.0
+        }
+      ],
+      "products": [],
+      "start": "2025-02-01"
+    },
+    {
+      "end": "2024-10-31",
+      "filed": "2024-12-06",
+      "accessions": [
+        "0000104169-24-000178"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSSegmentMember",
+          "name": "Walmart US Segment",
+          "revenue": 114875000000.0,
+          "operating_income": 5435000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalSegmentMember",
+          "name": "Walmart International Segment",
+          "revenue": 30277000000.0,
+          "operating_income": 1204000000.0
+        },
+        {
+          "key": "wmt:SamsClubSegmentMember",
+          "name": "Sams Club Segment",
+          "revenue": 22851000000.0,
+          "operating_income": 634000000.0
+        }
+      ],
+      "products": [],
+      "start": "2024-08-01"
+    },
+    {
+      "end": "2024-07-31",
+      "filed": "2024-08-30",
+      "accessions": [
+        "0000104169-24-000141"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSSegmentMember",
+          "name": "Walmart US Segment",
+          "revenue": 115347000000.0,
+          "operating_income": 6591000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalSegmentMember",
+          "name": "Walmart International Segment",
+          "revenue": 29567000000.0,
+          "operating_income": 1360000000.0
+        },
+        {
+          "key": "wmt:SamsClubSegmentMember",
+          "name": "Sams Club Segment",
+          "revenue": 22853000000.0,
+          "operating_income": 581000000.0
+        }
+      ],
+      "products": [],
+      "start": "2024-05-01"
+    },
+    {
+      "end": "2024-04-30",
+      "filed": "2024-06-07",
+      "accessions": [
+        "0000104169-24-000105"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSSegmentMember",
+          "name": "Walmart US Segment",
+          "revenue": 108670000000.0,
+          "operating_income": 5332000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalSegmentMember",
+          "name": "Walmart International Segment",
+          "revenue": 29833000000.0,
+          "operating_income": 1533000000.0
+        },
+        {
+          "key": "wmt:SamsClubSegmentMember",
+          "name": "Sams Club Segment",
+          "revenue": 21435000000.0,
+          "operating_income": 615000000.0
+        }
+      ],
+      "products": [],
+      "start": "2024-02-01"
+    },
+    {
+      "end": "2023-10-31",
+      "filed": "2023-11-30",
+      "accessions": [
+        "0000104169-23-000132"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSSegmentMember",
+          "name": "Walmart US Segment",
+          "revenue": 109419000000.0,
+          "operating_income": 4981000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalSegmentMember",
+          "name": "Walmart International Segment",
+          "revenue": 28022000000.0,
+          "operating_income": 1117000000.0
+        },
+        {
+          "key": "wmt:SamsClubSegmentMember",
+          "name": "Sams Club Segment",
+          "revenue": 21998000000.0,
+          "operating_income": 593000000.0
+        }
+      ],
+      "products": [],
+      "start": "2023-08-01"
+    },
+    {
+      "end": "2023-07-31",
+      "filed": "2023-09-01",
+      "accessions": [
+        "0000104169-23-000097"
+      ],
+      "segments": [
+        {
+          "key": "wmt:WalmartUSSegmentMember",
+          "name": "Walmart US Segment",
+          "revenue": 110854000000.0,
+          "operating_income": 6114000000.0
+        },
+        {
+          "key": "wmt:WalmartInternationalSegmentMember",
+          "name": "Walmart International Segment",
+          "revenue": 27596000000.0,
+          "operating_income": 1190000000.0
+        },
+        {
+          "key": "wmt:SamsClubSegmentMember",
+          "name": "Sams Club Segment",
+          "revenue": 21830000000.0,
+          "operating_income": 521000000.0
+        }
+      ],
+      "products": [],
+      "start": "2023-05-01"
+    }
+  ]
+}

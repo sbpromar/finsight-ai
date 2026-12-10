@@ -1,0 +1,2566 @@
+{
+  "as_of": "2026-12-07",
+  "companies": {
+    "AMD": [
+      {
+        "accession": "0000002488-26-000191",
+        "end": "2026-09-26",
+        "filed": "2026-11-04",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-12-28",
+        "source_accessions": [
+          "0000002488-26-000191",
+          "0000002488-26-000123"
+        ],
+        "start": "2026-06-28",
+        "values": {
+          "capex": 648000000.0,
+          "cfo": 1202000000.0,
+          "operating_income": 2832000000.0,
+          "revenue": 13377000000.0
+        }
+      },
+      {
+        "accession": "0000002488-26-000123",
+        "end": "2026-06-27",
+        "filed": "2026-08-05",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-12-28",
+        "source_accessions": [
+          "0000002488-26-000123",
+          "0000002488-26-000076"
+        ],
+        "start": "2026-03-29",
+        "values": {
+          "capex": 808000000.0,
+          "cfo": 2366000000.0,
+          "operating_income": 1990000000.0,
+          "revenue": 11536000000.0
+        }
+      },
+      {
+        "accession": "0000002488-26-000076",
+        "end": "2026-03-28",
+        "filed": "2026-05-06",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-12-28",
+        "source_accessions": [
+          "0000002488-26-000076"
+        ],
+        "start": "2025-12-28",
+        "values": {
+          "capex": 389000000.0,
+          "cfo": 2955000000.0,
+          "operating_income": 1476000000.0,
+          "revenue": 10253000000.0
+        }
+      },
+      {
+        "accession": "0000002488-26-000018",
+        "end": "2025-12-27",
+        "filed": "2026-02-04",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-12-29",
+        "source_accessions": [
+          "0000002488-26-000018",
+          "0000002488-25-000166"
+        ],
+        "start": "2025-09-28",
+        "values": {
+          "capex": 222000000.0,
+          "cfo": 2600000000.0,
+          "operating_income": 1752000000.0,
+          "revenue": 10270000000.0
+        }
+      },
+      {
+        "accession": "0000002488-25-000166",
+        "end": "2025-09-27",
+        "filed": "2025-11-05",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-12-29",
+        "source_accessions": [
+          "0000002488-25-000166",
+          "0000002488-25-000108"
+        ],
+        "start": "2025-06-29",
+        "values": {
+          "capex": 258000000.0,
+          "cfo": 2159000000.0,
+          "operating_income": 1270000000.0,
+          "revenue": 9246000000.0
+        }
+      },
+      {
+        "accession": "0000002488-25-000108",
+        "end": "2025-06-28",
+        "filed": "2025-08-06",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-12-29",
+        "source_accessions": [
+          "0000002488-25-000108",
+          "0000002488-25-000047"
+        ],
+        "start": "2025-03-30",
+        "values": {
+          "capex": 282000000.0,
+          "cfo": 2011000000.0,
+          "operating_income": -134000000.0,
+          "revenue": 7685000000.0
+        }
+      },
+      {
+        "accession": "0000002488-25-000047",
+        "end": "2025-03-29",
+        "filed": "2025-05-07",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-12-29",
+        "source_accessions": [
+          "0000002488-25-000047"
+        ],
+        "start": "2024-12-29",
+        "values": {
+          "capex": 212000000.0,
+          "cfo": 939000000.0,
+          "operating_income": 806000000.0,
+          "revenue": 7438000000.0
+        }
+      },
+      {
+        "accession": "0000002488-25-000012",
+        "end": "2024-12-28",
+        "filed": "2025-02-05",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-12-31",
+        "source_accessions": [
+          "0000002488-25-000012",
+          "0000002488-24-000163"
+        ],
+        "start": "2024-09-29",
+        "values": {
+          "capex": 208000000.0,
+          "cfo": 1299000000.0,
+          "operating_income": 871000000.0,
+          "revenue": 7658000000.0
+        }
+      },
+      {
+        "accession": "0000002488-24-000163",
+        "end": "2024-09-28",
+        "filed": "2024-10-30",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2023-12-31",
+        "source_accessions": [
+          "0000002488-24-000163",
+          "0000002488-24-000123"
+        ],
+        "start": "2024-06-30",
+        "values": {
+          "capex": 132000000.0,
+          "cfo": 628000000.0,
+          "operating_income": 724000000.0,
+          "revenue": 6819000000.0
+        }
+      },
+      {
+        "accession": "0000002488-24-000123",
+        "end": "2024-06-29",
+        "filed": "2024-07-31",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2023-12-31",
+        "source_accessions": [
+          "0000002488-24-000123",
+          "0000002488-24-000056"
+        ],
+        "start": "2024-03-31",
+        "values": {
+          "capex": 154000000.0,
+          "cfo": 593000000.0,
+          "operating_income": 269000000.0,
+          "revenue": 5835000000.0
+        }
+      },
+      {
+        "accession": "0000002488-24-000056",
+        "end": "2024-03-30",
+        "filed": "2024-05-01",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2023-12-31",
+        "source_accessions": [
+          "0000002488-24-000056"
+        ],
+        "start": "2023-12-31",
+        "values": {
+          "capex": 142000000.0,
+          "cfo": 521000000.0,
+          "operating_income": 36000000.0,
+          "revenue": 5473000000.0
+        }
+      },
+      {
+        "accession": "0000002488-24-000012",
+        "end": "2023-12-30",
+        "filed": "2024-01-31",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-01-01",
+        "source_accessions": [
+          "0000002488-24-000012",
+          "0000002488-23-000195"
+        ],
+        "start": "2023-10-01",
+        "values": {
+          "capex": 139000000.0,
+          "cfo": 381000000.0,
+          "operating_income": 342000000.0,
+          "revenue": 6168000000.0
+        }
+      }
+    ],
+    "AMZN": [
+      {
+        "accession": "0001018724-26-000040",
+        "end": "2026-09-30",
+        "filed": "2026-10-30",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2026-01-01",
+        "source_accessions": [
+          "0001018724-26-000040"
+        ],
+        "start": "2026-07-01",
+        "values": {
+          "capex": 77259000000.0,
+          "cfo": 42422000000.0,
+          "operating_income": 28076000000.0,
+          "revenue": 201944000000.0
+        }
+      },
+      {
+        "accession": "0001018724-26-000026",
+        "end": "2026-06-30",
+        "filed": "2026-07-31",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2026-01-01",
+        "source_accessions": [
+          "0001018724-26-000026"
+        ],
+        "start": "2026-04-01",
+        "values": {
+          "capex": 54208000000.0,
+          "cfo": 45387000000.0,
+          "operating_income": 27461000000.0,
+          "revenue": 200606000000.0
+        }
+      },
+      {
+        "accession": "0001018724-26-000014",
+        "end": "2026-03-31",
+        "filed": "2026-04-30",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2026-01-01",
+        "source_accessions": [
+          "0001018724-26-000014"
+        ],
+        "start": "2026-01-01",
+        "values": {
+          "capex": 44203000000.0,
+          "cfo": 26032000000.0,
+          "operating_income": 23852000000.0,
+          "revenue": 181519000000.0
+        }
+      },
+      {
+        "accession": "0001018724-26-000004",
+        "end": "2025-12-31",
+        "filed": "2026-02-06",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001018724-26-000004",
+          "0001018724-25-000123"
+        ],
+        "start": "2025-10-01",
+        "values": {
+          "capex": 39522000000.0,
+          "cfo": 54459000000.0,
+          "operating_income": 24977000000.0,
+          "revenue": 213386000000.0
+        }
+      },
+      {
+        "accession": "0001018724-25-000123",
+        "end": "2025-09-30",
+        "filed": "2025-10-31",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001018724-25-000123"
+        ],
+        "start": "2025-07-01",
+        "values": {
+          "capex": 35095000000.0,
+          "cfo": 35525000000.0,
+          "operating_income": 17422000000.0,
+          "revenue": 180169000000.0
+        }
+      },
+      {
+        "accession": "0001018724-25-000086",
+        "end": "2025-06-30",
+        "filed": "2025-08-01",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001018724-25-000086"
+        ],
+        "start": "2025-04-01",
+        "values": {
+          "capex": 32183000000.0,
+          "cfo": 32515000000.0,
+          "operating_income": 19171000000.0,
+          "revenue": 167702000000.0
+        }
+      },
+      {
+        "accession": "0001018724-25-000036",
+        "end": "2025-03-31",
+        "filed": "2025-05-02",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001018724-25-000036"
+        ],
+        "start": "2025-01-01",
+        "values": {
+          "capex": 25019000000.0,
+          "cfo": 17015000000.0,
+          "operating_income": 18405000000.0,
+          "revenue": 155667000000.0
+        }
+      },
+      {
+        "accession": "0001018724-25-000004",
+        "end": "2024-12-31",
+        "filed": "2025-02-07",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001018724-25-000004",
+          "0001018724-24-000161"
+        ],
+        "start": "2024-10-01",
+        "values": {
+          "capex": 27834000000.0,
+          "cfo": 45636000000.0,
+          "operating_income": 21203000000.0,
+          "revenue": 187792000000.0
+        }
+      },
+      {
+        "accession": "0001018724-24-000161",
+        "end": "2024-09-30",
+        "filed": "2024-11-01",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001018724-24-000161"
+        ],
+        "start": "2024-07-01",
+        "values": {
+          "capex": 22620000000.0,
+          "cfo": 25971000000.0,
+          "operating_income": 17411000000.0,
+          "revenue": 158877000000.0
+        }
+      },
+      {
+        "accession": "0001018724-24-000130",
+        "end": "2024-06-30",
+        "filed": "2024-08-02",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001018724-24-000130"
+        ],
+        "start": "2024-04-01",
+        "values": {
+          "capex": 17620000000.0,
+          "cfo": 25281000000.0,
+          "operating_income": 14672000000.0,
+          "revenue": 147977000000.0
+        }
+      },
+      {
+        "accession": "0001018724-24-000083",
+        "end": "2024-03-31",
+        "filed": "2024-05-01",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001018724-24-000083"
+        ],
+        "start": "2024-01-01",
+        "values": {
+          "capex": 14925000000.0,
+          "cfo": 18989000000.0,
+          "operating_income": 15307000000.0,
+          "revenue": 143313000000.0
+        }
+      },
+      {
+        "accession": "0001018724-24-000008",
+        "end": "2023-12-31",
+        "filed": "2024-02-02",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-01-01",
+        "source_accessions": [
+          "0001018724-24-000008",
+          "0001018724-23-000018"
+        ],
+        "start": "2023-10-01",
+        "values": {
+          "capex": 14588000000.0,
+          "cfo": 42465000000.0,
+          "operating_income": 13209000000.0,
+          "revenue": 169961000000.0
+        }
+      }
+    ],
+    "AVGO": [
+      {
+        "accession": "0001730168-26-000080",
+        "end": "2026-08-02",
+        "filed": "2026-09-10",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-11-03",
+        "source_accessions": [
+          "0001730168-26-000080",
+          "0001730168-26-000054"
+        ],
+        "start": "2026-05-04",
+        "values": {
+          "capex": 532000000.0,
+          "cfo": 14197000000.0,
+          "operating_income": 15955000000.0,
+          "revenue": 29591000000.0
+        }
+      },
+      {
+        "accession": "0001730168-26-000054",
+        "end": "2026-05-03",
+        "filed": "2026-06-09",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-11-03",
+        "source_accessions": [
+          "0001730168-26-000054",
+          "0001730168-26-000016"
+        ],
+        "start": "2026-02-02",
+        "values": {
+          "capex": 231000000.0,
+          "cfo": 10493000000.0,
+          "operating_income": 10788000000.0,
+          "revenue": 22187000000.0
+        }
+      },
+      {
+        "accession": "0001730168-26-000016",
+        "end": "2026-02-01",
+        "filed": "2026-03-11",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-11-03",
+        "source_accessions": [
+          "0001730168-26-000016"
+        ],
+        "start": "2025-11-03",
+        "values": {
+          "capex": 250000000.0,
+          "cfo": 8260000000.0,
+          "operating_income": 8563000000.0,
+          "revenue": 19311000000.0
+        }
+      },
+      {
+        "accession": "0001730168-25-000121",
+        "end": "2025-11-02",
+        "filed": "2025-12-18",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-11-04",
+        "source_accessions": [
+          "0001730168-25-000121",
+          "0001730168-25-000098"
+        ],
+        "start": "2025-08-04",
+        "values": {
+          "capex": 237000000.0,
+          "cfo": 7703000000.0,
+          "operating_income": 7508000000.0,
+          "revenue": 18015000000.0
+        }
+      },
+      {
+        "accession": "0001730168-25-000098",
+        "end": "2025-08-03",
+        "filed": "2025-09-10",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-11-04",
+        "source_accessions": [
+          "0001730168-25-000098",
+          "0001730168-25-000064"
+        ],
+        "start": "2025-05-05",
+        "values": {
+          "capex": 142000000.0,
+          "cfo": 7166000000.0,
+          "operating_income": 5887000000.0,
+          "revenue": 15952000000.0
+        }
+      },
+      {
+        "accession": "0001730168-25-000064",
+        "end": "2025-05-04",
+        "filed": "2025-06-11",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-11-04",
+        "source_accessions": [
+          "0001730168-25-000064",
+          "0001730168-25-000021"
+        ],
+        "start": "2025-02-03",
+        "values": {
+          "capex": 144000000.0,
+          "cfo": 6555000000.0,
+          "operating_income": 5829000000.0,
+          "revenue": 15004000000.0
+        }
+      },
+      {
+        "accession": "0001730168-25-000021",
+        "end": "2025-02-02",
+        "filed": "2025-03-12",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-11-04",
+        "source_accessions": [
+          "0001730168-25-000021"
+        ],
+        "start": "2024-11-04",
+        "values": {
+          "capex": 100000000.0,
+          "cfo": 6113000000.0,
+          "operating_income": 6260000000.0,
+          "revenue": 14916000000.0
+        }
+      },
+      {
+        "accession": "0001730168-24-000139",
+        "end": "2024-11-03",
+        "filed": "2024-12-20",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-10-30",
+        "source_accessions": [
+          "0001730168-24-000139",
+          "0001730168-24-000099"
+        ],
+        "start": "2024-08-05",
+        "values": {
+          "capex": 122000000.0,
+          "cfo": 5604000000.0,
+          "operating_income": 4627000000.0,
+          "revenue": 14054000000.0
+        }
+      },
+      {
+        "accession": "0001730168-24-000099",
+        "end": "2024-08-04",
+        "filed": "2024-09-11",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2023-10-30",
+        "source_accessions": [
+          "0001730168-24-000099",
+          "0001730168-24-000080"
+        ],
+        "start": "2024-05-06",
+        "values": {
+          "capex": 172000000.0,
+          "cfo": 4963000000.0,
+          "operating_income": 3788000000.0,
+          "revenue": 13072000000.0
+        }
+      },
+      {
+        "accession": "0001730168-24-000080",
+        "end": "2024-05-05",
+        "filed": "2024-06-13",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2023-10-30",
+        "source_accessions": [
+          "0001730168-24-000080",
+          "0001730168-24-000023"
+        ],
+        "start": "2024-02-05",
+        "values": {
+          "capex": 132000000.0,
+          "cfo": 4580000000.0,
+          "operating_income": 2965000000.0,
+          "revenue": 12487000000.0
+        }
+      },
+      {
+        "accession": "0001730168-24-000023",
+        "end": "2024-02-04",
+        "filed": "2024-03-14",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2023-10-30",
+        "source_accessions": [
+          "0001730168-24-000023"
+        ],
+        "start": "2023-10-30",
+        "values": {
+          "capex": 122000000.0,
+          "cfo": 4815000000.0,
+          "operating_income": 2083000000.0,
+          "revenue": 11961000000.0
+        }
+      },
+      {
+        "accession": "0001730168-23-000096",
+        "end": "2023-10-29",
+        "filed": "2023-12-14",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2022-10-31",
+        "source_accessions": [
+          "0001730168-23-000096",
+          "0001730168-23-000077"
+        ],
+        "start": "2023-07-31",
+        "values": {
+          "capex": 105000000.0,
+          "cfo": 4828000000.0,
+          "operating_income": 4240000000.0,
+          "revenue": 9295000000.0
+        }
+      }
+    ],
+    "COST": [
+      {
+        "accession": "0000909832-26-000093",
+        "end": "2026-08-30",
+        "filed": "2026-10-07",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-09-01",
+        "source_accessions": [
+          "0000909832-26-000093",
+          "0000909832-26-000051"
+        ],
+        "start": "2026-05-11",
+        "values": {
+          "capex": 2207000000.0,
+          "cfo": 4684000000.0,
+          "operating_income": 3801000000.0,
+          "revenue": 95723000000.0
+        }
+      },
+      {
+        "accession": "0000909832-26-000051",
+        "end": "2026-05-10",
+        "filed": "2026-06-03",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-09-01",
+        "source_accessions": [
+          "0000909832-26-000051",
+          "0000909832-26-000029"
+        ],
+        "start": "2026-02-16",
+        "values": {
+          "capex": 1413000000.0,
+          "cfo": 3449000000.0,
+          "operating_income": 2815000000.0,
+          "revenue": 70527000000.0
+        }
+      },
+      {
+        "accession": "0000909832-26-000029",
+        "end": "2026-02-15",
+        "filed": "2026-03-11",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-09-01",
+        "source_accessions": [
+          "0000909832-26-000029",
+          "0000909832-25-000169"
+        ],
+        "start": "2025-11-24",
+        "values": {
+          "capex": 1289000000.0,
+          "cfo": 2996000000.0,
+          "operating_income": 2606000000.0,
+          "revenue": 69597000000.0
+        }
+      },
+      {
+        "accession": "0000909832-25-000169",
+        "end": "2025-11-23",
+        "filed": "2025-12-17",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-09-01",
+        "source_accessions": [
+          "0000909832-25-000169"
+        ],
+        "start": "2025-09-01",
+        "values": {
+          "capex": 1526000000.0,
+          "cfo": 4688000000.0,
+          "operating_income": 2463000000.0,
+          "revenue": 67307000000.0
+        }
+      },
+      {
+        "accession": "0000909832-25-000101",
+        "end": "2025-08-31",
+        "filed": "2025-10-08",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-09-02",
+        "source_accessions": [
+          "0000909832-25-000101",
+          "0000909832-25-000033"
+        ],
+        "start": "2025-05-12",
+        "values": {
+          "capex": 1966000000.0,
+          "cfo": 3867000000.0,
+          "operating_income": 3341000000.0,
+          "revenue": 86156000000.0
+        }
+      },
+      {
+        "accession": "0000909832-25-000033",
+        "end": "2025-05-11",
+        "filed": "2025-06-05",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-09-02",
+        "source_accessions": [
+          "0000909832-25-000033",
+          "0000909832-25-000015"
+        ],
+        "start": "2025-02-17",
+        "values": {
+          "capex": 1131000000.0,
+          "cfo": 3460000000.0,
+          "operating_income": 2530000000.0,
+          "revenue": 63205000000.0
+        }
+      },
+      {
+        "accession": "0000909832-25-000015",
+        "end": "2025-02-16",
+        "filed": "2025-03-13",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-09-02",
+        "source_accessions": [
+          "0000909832-25-000015",
+          "0000909832-24-000079"
+        ],
+        "start": "2024-11-25",
+        "values": {
+          "capex": 1137000000.0,
+          "cfo": 2748000000.0,
+          "operating_income": 2316000000.0,
+          "revenue": 63723000000.0
+        }
+      },
+      {
+        "accession": "0000909832-24-000079",
+        "end": "2024-11-24",
+        "filed": "2024-12-19",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-09-02",
+        "source_accessions": [
+          "0000909832-24-000079"
+        ],
+        "start": "2024-09-02",
+        "values": {
+          "capex": 1264000000.0,
+          "cfo": 3260000000.0,
+          "operating_income": 2196000000.0,
+          "revenue": 62151000000.0
+        }
+      },
+      {
+        "accession": "0000909832-24-000049",
+        "end": "2024-09-01",
+        "filed": "2024-10-09",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-09-04",
+        "source_accessions": [
+          "0000909832-24-000049",
+          "0000909832-24-000029"
+        ],
+        "start": "2024-05-13",
+        "values": {
+          "capex": 1577000000.0,
+          "cfo": 2958000000.0,
+          "operating_income": 3042000000.0,
+          "revenue": 79697000000.0
+        }
+      },
+      {
+        "accession": "0000909832-24-000029",
+        "end": "2024-05-12",
+        "filed": "2024-06-06",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2023-09-04",
+        "source_accessions": [
+          "0000909832-24-000029",
+          "0000909832-24-000017"
+        ],
+        "start": "2024-02-19",
+        "values": {
+          "capex": 1062000000.0,
+          "cfo": 2999000000.0,
+          "operating_income": 2197000000.0,
+          "revenue": 58515000000.0
+        }
+      },
+      {
+        "accession": "0000909832-24-000017",
+        "end": "2024-02-18",
+        "filed": "2024-03-13",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2023-09-04",
+        "source_accessions": [
+          "0000909832-24-000017",
+          "0000909832-23-000065"
+        ],
+        "start": "2023-11-27",
+        "values": {
+          "capex": 1031000000.0,
+          "cfo": 731000000.0,
+          "operating_income": 2062000000.0,
+          "revenue": 58442000000.0
+        }
+      },
+      {
+        "accession": "0000909832-23-000065",
+        "end": "2023-11-26",
+        "filed": "2023-12-20",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2023-09-04",
+        "source_accessions": [
+          "0000909832-23-000065"
+        ],
+        "start": "2023-09-04",
+        "values": {
+          "capex": 1040000000.0,
+          "cfo": 4651000000.0,
+          "operating_income": 1984000000.0,
+          "revenue": 57799000000.0
+        }
+      }
+    ],
+    "CRM": [
+      {
+        "accession": "0001108524-26-000260",
+        "end": "2026-10-31",
+        "filed": "2026-12-03",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2026-02-01",
+        "source_accessions": [
+          "0001108524-26-000260"
+        ],
+        "start": "2026-08-01",
+        "values": {
+          "capex": 168000000.0,
+          "cfo": 1634000000.0,
+          "operating_income": 2657000000.0,
+          "revenue": 11630000000.0
+        }
+      },
+      {
+        "accession": "0001108524-26-000190",
+        "end": "2026-07-31",
+        "filed": "2026-08-27",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2026-02-01",
+        "source_accessions": [
+          "0001108524-26-000190"
+        ],
+        "start": "2026-05-01",
+        "values": {
+          "capex": 171000000.0,
+          "cfo": 1269000000.0,
+          "operating_income": 2331000000.0,
+          "revenue": 11345000000.0
+        }
+      },
+      {
+        "accession": "0001108524-26-000127",
+        "end": "2026-04-30",
+        "filed": "2026-05-28",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2026-02-01",
+        "source_accessions": [
+          "0001108524-26-000127"
+        ],
+        "start": "2026-02-01",
+        "values": {
+          "capex": 145000000.0,
+          "cfo": 6701000000.0,
+          "operating_income": 2347000000.0,
+          "revenue": 11133000000.0
+        }
+      },
+      {
+        "accession": "0001108524-26-000060",
+        "end": "2026-01-31",
+        "filed": "2026-03-02",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-02-01",
+        "source_accessions": [
+          "0001108524-26-000060",
+          "0001108524-25-000238"
+        ],
+        "start": "2025-11-01",
+        "values": {
+          "capex": 141000000.0,
+          "cfo": 5464000000.0,
+          "operating_income": 1869000000.0,
+          "revenue": 11201000000.0
+        }
+      },
+      {
+        "accession": "0001108524-25-000238",
+        "end": "2025-10-31",
+        "filed": "2025-12-04",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-02-01",
+        "source_accessions": [
+          "0001108524-25-000238"
+        ],
+        "start": "2025-08-01",
+        "values": {
+          "capex": 139000000.0,
+          "cfo": 2316000000.0,
+          "operating_income": 2188000000.0,
+          "revenue": 10259000000.0
+        }
+      },
+      {
+        "accession": "0001108524-25-000088",
+        "end": "2025-07-31",
+        "filed": "2025-09-04",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-02-01",
+        "source_accessions": [
+          "0001108524-25-000088"
+        ],
+        "start": "2025-05-01",
+        "values": {
+          "capex": 135000000.0,
+          "cfo": 740000000.0,
+          "operating_income": 2332000000.0,
+          "revenue": 10236000000.0
+        }
+      },
+      {
+        "accession": "0001108524-25-000030",
+        "end": "2025-04-30",
+        "filed": "2025-05-29",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-02-01",
+        "source_accessions": [
+          "0001108524-25-000030"
+        ],
+        "start": "2025-02-01",
+        "values": {
+          "capex": 179000000.0,
+          "cfo": 6476000000.0,
+          "operating_income": 1942000000.0,
+          "revenue": 9829000000.0
+        }
+      },
+      {
+        "accession": "0001108524-25-000006",
+        "end": "2025-01-31",
+        "filed": "2025-03-05",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-02-01",
+        "source_accessions": [
+          "0001108524-25-000006",
+          "0001108524-24-000034"
+        ],
+        "start": "2024-11-01",
+        "values": {
+          "capex": 154000000.0,
+          "cfo": 3970000000.0,
+          "operating_income": 1820000000.0,
+          "revenue": 9993000000.0
+        }
+      },
+      {
+        "accession": "0001108524-24-000034",
+        "end": "2024-10-31",
+        "filed": "2024-12-04",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-02-01",
+        "source_accessions": [
+          "0001108524-24-000034"
+        ],
+        "start": "2024-08-01",
+        "values": {
+          "capex": 204000000.0,
+          "cfo": 1983000000.0,
+          "operating_income": 1893000000.0,
+          "revenue": 9444000000.0
+        }
+      },
+      {
+        "accession": "0001108524-24-000022",
+        "end": "2024-07-31",
+        "filed": "2024-08-29",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-02-01",
+        "source_accessions": [
+          "0001108524-24-000022"
+        ],
+        "start": "2024-05-01",
+        "values": {
+          "capex": 137000000.0,
+          "cfo": 892000000.0,
+          "operating_income": 1783000000.0,
+          "revenue": 9325000000.0
+        }
+      },
+      {
+        "accession": "0001108524-24-000009",
+        "end": "2024-04-30",
+        "filed": "2024-05-30",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-02-01",
+        "source_accessions": [
+          "0001108524-24-000009"
+        ],
+        "start": "2024-02-01",
+        "values": {
+          "capex": 163000000.0,
+          "cfo": 6247000000.0,
+          "operating_income": 1709000000.0,
+          "revenue": 9133000000.0
+        }
+      },
+      {
+        "accession": "0001108524-24-000005",
+        "end": "2024-01-31",
+        "filed": "2024-03-06",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-02-01",
+        "source_accessions": [
+          "0001108524-24-000005",
+          "0001108524-23-000048"
+        ],
+        "start": "2023-11-01",
+        "values": {
+          "capex": 147000000.0,
+          "cfo": 3403000000.0,
+          "operating_income": 1622000000.0,
+          "revenue": 9287000000.0
+        }
+      }
+    ],
+    "GOOGL": [
+      {
+        "accession": "0001652044-26-000084",
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2026-01-01",
+        "source_accessions": [
+          "0001652044-26-000084",
+          "0001652044-26-000071"
+        ],
+        "start": "2026-07-01",
+        "values": {
+          "capex": 51355000000.0,
+          "cfo": 42290000000.0,
+          "operating_income": 40576000000.0,
+          "revenue": 127577000000.0
+        }
+      },
+      {
+        "accession": "0001652044-26-000071",
+        "end": "2026-06-30",
+        "filed": "2026-07-23",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2026-01-01",
+        "source_accessions": [
+          "0001652044-26-000071",
+          "0001652044-26-000048"
+        ],
+        "start": "2026-04-01",
+        "values": {
+          "capex": 44924000000.0,
+          "cfo": 39069000000.0,
+          "operating_income": 40770000000.0,
+          "revenue": 119796000000.0
+        }
+      },
+      {
+        "accession": "0001652044-26-000048",
+        "end": "2026-03-31",
+        "filed": "2026-04-30",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2026-01-01",
+        "source_accessions": [
+          "0001652044-26-000048"
+        ],
+        "start": "2026-01-01",
+        "values": {
+          "capex": 35674000000.0,
+          "cfo": 45790000000.0,
+          "operating_income": 39696000000.0,
+          "revenue": 109896000000.0
+        }
+      },
+      {
+        "accession": "0001652044-26-000018",
+        "end": "2025-12-31",
+        "filed": "2026-02-05",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001652044-26-000018",
+          "0001652044-25-000091"
+        ],
+        "start": "2025-10-01",
+        "values": {
+          "capex": 27851000000.0,
+          "cfo": 52402000000.0,
+          "operating_income": 35934000000.0,
+          "revenue": 113829000000.0
+        }
+      },
+      {
+        "accession": "0001652044-25-000091",
+        "end": "2025-09-30",
+        "filed": "2025-10-30",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001652044-25-000091",
+          "0001652044-25-000062"
+        ],
+        "start": "2025-07-01",
+        "values": {
+          "capex": 23953000000.0,
+          "cfo": 48414000000.0,
+          "operating_income": 31228000000.0,
+          "revenue": 102346000000.0
+        }
+      },
+      {
+        "accession": "0001652044-25-000062",
+        "end": "2025-06-30",
+        "filed": "2025-07-24",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001652044-25-000062",
+          "0001652044-25-000043"
+        ],
+        "start": "2025-04-01",
+        "values": {
+          "capex": 22446000000.0,
+          "cfo": 27747000000.0,
+          "operating_income": 31271000000.0,
+          "revenue": 96428000000.0
+        }
+      },
+      {
+        "accession": "0001652044-25-000043",
+        "end": "2025-03-31",
+        "filed": "2025-04-25",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001652044-25-000043"
+        ],
+        "start": "2025-01-01",
+        "values": {
+          "capex": 17197000000.0,
+          "cfo": 36150000000.0,
+          "operating_income": 30606000000.0,
+          "revenue": 90234000000.0
+        }
+      },
+      {
+        "accession": "0001652044-25-000014",
+        "end": "2024-12-31",
+        "filed": "2025-02-05",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001652044-25-000014",
+          "0001652044-24-000118"
+        ],
+        "start": "2024-10-01",
+        "values": {
+          "capex": 14276000000.0,
+          "cfo": 39113000000.0,
+          "operating_income": 30972000000.0,
+          "revenue": 96469000000.0
+        }
+      },
+      {
+        "accession": "0001652044-24-000118",
+        "end": "2024-09-30",
+        "filed": "2024-10-30",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001652044-24-000118",
+          "0001652044-24-000079"
+        ],
+        "start": "2024-07-01",
+        "values": {
+          "capex": 13061000000.0,
+          "cfo": 30698000000.0,
+          "operating_income": 28521000000.0,
+          "revenue": 88268000000.0
+        }
+      },
+      {
+        "accession": "0001652044-24-000079",
+        "end": "2024-06-30",
+        "filed": "2024-07-24",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001652044-24-000079",
+          "0001652044-24-000053"
+        ],
+        "start": "2024-04-01",
+        "values": {
+          "capex": 13186000000.0,
+          "cfo": 26640000000.0,
+          "operating_income": 27425000000.0,
+          "revenue": 84742000000.0
+        }
+      },
+      {
+        "accession": "0001652044-24-000053",
+        "end": "2024-03-31",
+        "filed": "2024-04-26",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001652044-24-000053"
+        ],
+        "start": "2024-01-01",
+        "values": {
+          "capex": 12012000000.0,
+          "cfo": 28848000000.0,
+          "operating_income": 25472000000.0,
+          "revenue": 80539000000.0
+        }
+      },
+      {
+        "accession": "0001652044-24-000022",
+        "end": "2023-12-31",
+        "filed": "2024-01-31",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-01-01",
+        "source_accessions": [
+          "0001652044-24-000022",
+          "0001652044-23-000094"
+        ],
+        "start": "2023-10-01",
+        "values": {
+          "capex": 11019000000.0,
+          "cfo": 18915000000.0,
+          "operating_income": 23697000000.0,
+          "revenue": 86310000000.0
+        }
+      }
+    ],
+    "META": [
+      {
+        "accession": "0001628280-26-066773",
+        "end": "2026-09-30",
+        "filed": "2026-10-22",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2026-01-01",
+        "source_accessions": [
+          "0001628280-26-066773",
+          "0001628280-26-050705"
+        ],
+        "start": "2026-07-01",
+        "values": {
+          "capex": 33942000000.0,
+          "cfo": 32785000000.0,
+          "operating_income": 12988000000.0,
+          "revenue": 64601000000.0
+        }
+      },
+      {
+        "accession": "0001628280-26-050705",
+        "end": "2026-06-30",
+        "filed": "2026-07-30",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2026-01-01",
+        "source_accessions": [
+          "0001628280-26-050705",
+          "0001628280-26-028526"
+        ],
+        "start": "2026-04-01",
+        "values": {
+          "capex": 30116000000.0,
+          "cfo": 31862000000.0,
+          "operating_income": 18775000000.0,
+          "revenue": 60801000000.0
+        }
+      },
+      {
+        "accession": "0001628280-26-028526",
+        "end": "2026-03-31",
+        "filed": "2026-04-30",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2026-01-01",
+        "source_accessions": [
+          "0001628280-26-028526"
+        ],
+        "start": "2026-01-01",
+        "values": {
+          "capex": 18997000000.0,
+          "cfo": 32226000000.0,
+          "operating_income": 22872000000.0,
+          "revenue": 56311000000.0
+        }
+      },
+      {
+        "accession": "0001628280-26-003942",
+        "end": "2025-12-31",
+        "filed": "2026-01-29",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001628280-26-003942",
+          "0001628280-25-047240"
+        ],
+        "start": "2025-10-01",
+        "values": {
+          "capex": 21383000000.0,
+          "cfo": 36214000000.0,
+          "operating_income": 24745000000.0,
+          "revenue": 59893000000.0
+        }
+      },
+      {
+        "accession": "0001628280-25-047240",
+        "end": "2025-09-30",
+        "filed": "2025-10-30",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001628280-25-047240",
+          "0001628280-25-036791"
+        ],
+        "start": "2025-07-01",
+        "values": {
+          "capex": 18829000000.0,
+          "cfo": 29999000000.0,
+          "operating_income": 20535000000.0,
+          "revenue": 51242000000.0
+        }
+      },
+      {
+        "accession": "0001628280-25-036791",
+        "end": "2025-06-30",
+        "filed": "2025-07-31",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001628280-25-036791",
+          "0001326801-25-000054"
+        ],
+        "start": "2025-04-01",
+        "values": {
+          "capex": 16538000000.0,
+          "cfo": 25561000000.0,
+          "operating_income": 20441000000.0,
+          "revenue": 47516000000.0
+        }
+      },
+      {
+        "accession": "0001326801-25-000054",
+        "end": "2025-03-31",
+        "filed": "2025-05-01",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-01-01",
+        "source_accessions": [
+          "0001326801-25-000054"
+        ],
+        "start": "2025-01-01",
+        "values": {
+          "capex": 12941000000.0,
+          "cfo": 24026000000.0,
+          "operating_income": 17555000000.0,
+          "revenue": 42314000000.0
+        }
+      },
+      {
+        "accession": "0001326801-25-000017",
+        "end": "2024-12-31",
+        "filed": "2025-01-30",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001326801-25-000017",
+          "0001326801-24-000081"
+        ],
+        "start": "2024-10-01",
+        "values": {
+          "capex": 14425000000.0,
+          "cfo": 27988000000.0,
+          "operating_income": 23364000000.0,
+          "revenue": 48385000000.0
+        }
+      },
+      {
+        "accession": "0001326801-24-000081",
+        "end": "2024-09-30",
+        "filed": "2024-10-31",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001326801-24-000081",
+          "0001326801-24-000069"
+        ],
+        "start": "2024-07-01",
+        "values": {
+          "capex": 8258000000.0,
+          "cfo": 24724000000.0,
+          "operating_income": 17350000000.0,
+          "revenue": 40589000000.0
+        }
+      },
+      {
+        "accession": "0001326801-24-000069",
+        "end": "2024-06-30",
+        "filed": "2024-08-01",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001326801-24-000069",
+          "0001326801-24-000049"
+        ],
+        "start": "2024-04-01",
+        "values": {
+          "capex": 8173000000.0,
+          "cfo": 19370000000.0,
+          "operating_income": 14847000000.0,
+          "revenue": 39071000000.0
+        }
+      },
+      {
+        "accession": "0001326801-24-000049",
+        "end": "2024-03-31",
+        "filed": "2024-04-25",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-01-01",
+        "source_accessions": [
+          "0001326801-24-000049"
+        ],
+        "start": "2024-01-01",
+        "values": {
+          "capex": 6400000000.0,
+          "cfo": 19246000000.0,
+          "operating_income": 13818000000.0,
+          "revenue": 36455000000.0
+        }
+      },
+      {
+        "accession": "0001326801-24-000012",
+        "end": "2023-12-31",
+        "filed": "2024-02-02",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-01-01",
+        "source_accessions": [
+          "0001326801-24-000012",
+          "0001326801-23-000103"
+        ],
+        "start": "2023-10-01",
+        "values": {
+          "capex": 7665000000.0,
+          "cfo": 19404000000.0,
+          "operating_income": 16384000000.0,
+          "revenue": 40111000000.0
+        }
+      }
+    ],
+    "MSFT": [
+      {
+        "accession": "0001193125-26-436133",
+        "end": "2026-09-30",
+        "filed": "2026-10-28",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2026-07-01",
+        "source_accessions": [
+          "0001193125-26-436133"
+        ],
+        "start": "2026-07-01",
+        "values": {
+          "capex": 39367000000.0,
+          "cfo": 58000000000.0,
+          "operating_income": 45915000000.0,
+          "revenue": 92279000000.0
+        }
+      },
+      {
+        "accession": "0001193125-26-323660",
+        "end": "2026-06-30",
+        "filed": "2026-07-29",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-07-01",
+        "source_accessions": [
+          "0001193125-26-323660",
+          "0001193125-26-191507"
+        ],
+        "start": "2026-04-01",
+        "values": {
+          "capex": 35802000000.0,
+          "cfo": 55441000000.0,
+          "operating_income": 40603000000.0,
+          "revenue": 90007000000.0
+        }
+      },
+      {
+        "accession": "0001193125-26-191507",
+        "end": "2026-03-31",
+        "filed": "2026-04-29",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-07-01",
+        "source_accessions": [
+          "0001193125-26-191507"
+        ],
+        "start": "2026-01-01",
+        "values": {
+          "capex": 30876000000.0,
+          "cfo": 46679000000.0,
+          "operating_income": 38398000000.0,
+          "revenue": 82886000000.0
+        }
+      },
+      {
+        "accession": "0001193125-26-027207",
+        "end": "2025-12-31",
+        "filed": "2026-01-28",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-07-01",
+        "source_accessions": [
+          "0001193125-26-027207"
+        ],
+        "start": "2025-10-01",
+        "values": {
+          "capex": 29876000000.0,
+          "cfo": 35758000000.0,
+          "operating_income": 38275000000.0,
+          "revenue": 81273000000.0
+        }
+      },
+      {
+        "accession": "0001193125-25-256321",
+        "end": "2025-09-30",
+        "filed": "2025-10-29",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-07-01",
+        "source_accessions": [
+          "0001193125-25-256321"
+        ],
+        "start": "2025-07-01",
+        "values": {
+          "capex": 19394000000.0,
+          "cfo": 45057000000.0,
+          "operating_income": 37961000000.0,
+          "revenue": 77673000000.0
+        }
+      },
+      {
+        "accession": "0000950170-25-100235",
+        "end": "2025-06-30",
+        "filed": "2025-07-30",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-07-01",
+        "source_accessions": [
+          "0000950170-25-100235",
+          "0000950170-25-061046"
+        ],
+        "start": "2025-04-01",
+        "values": {
+          "capex": 17079000000.0,
+          "cfo": 42647000000.0,
+          "operating_income": 34323000000.0,
+          "revenue": 76441000000.0
+        }
+      },
+      {
+        "accession": "0000950170-25-061046",
+        "end": "2025-03-31",
+        "filed": "2025-04-30",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-07-01",
+        "source_accessions": [
+          "0000950170-25-061046"
+        ],
+        "start": "2025-01-01",
+        "values": {
+          "capex": 16745000000.0,
+          "cfo": 37044000000.0,
+          "operating_income": 32000000000.0,
+          "revenue": 70066000000.0
+        }
+      },
+      {
+        "accession": "0000950170-25-010491",
+        "end": "2024-12-31",
+        "filed": "2025-01-29",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-07-01",
+        "source_accessions": [
+          "0000950170-25-010491"
+        ],
+        "start": "2024-10-01",
+        "values": {
+          "capex": 15804000000.0,
+          "cfo": 22291000000.0,
+          "operating_income": 31653000000.0,
+          "revenue": 69632000000.0
+        }
+      },
+      {
+        "accession": "0000950170-24-118967",
+        "end": "2024-09-30",
+        "filed": "2024-10-30",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-07-01",
+        "source_accessions": [
+          "0000950170-24-118967"
+        ],
+        "start": "2024-07-01",
+        "values": {
+          "capex": 14923000000.0,
+          "cfo": 34180000000.0,
+          "operating_income": 30552000000.0,
+          "revenue": 65585000000.0
+        }
+      },
+      {
+        "accession": "0000950170-24-087843",
+        "end": "2024-06-30",
+        "filed": "2024-07-30",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-07-01",
+        "source_accessions": [
+          "0000950170-24-087843",
+          "0000950170-24-048288"
+        ],
+        "start": "2024-04-01",
+        "values": {
+          "capex": 13873000000.0,
+          "cfo": 37195000000.0,
+          "operating_income": 27925000000.0,
+          "revenue": 64727000000.0
+        }
+      },
+      {
+        "accession": "0000950170-24-048288",
+        "end": "2024-03-31",
+        "filed": "2024-04-25",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2023-07-01",
+        "source_accessions": [
+          "0000950170-24-048288"
+        ],
+        "start": "2024-01-01",
+        "values": {
+          "capex": 10952000000.0,
+          "cfo": 31917000000.0,
+          "operating_income": 27581000000.0,
+          "revenue": 61858000000.0
+        }
+      },
+      {
+        "accession": "0000950170-24-008814",
+        "end": "2023-12-31",
+        "filed": "2024-01-30",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2023-07-01",
+        "source_accessions": [
+          "0000950170-24-008814"
+        ],
+        "start": "2023-10-01",
+        "values": {
+          "capex": 9735000000.0,
+          "cfo": 18853000000.0,
+          "operating_income": 27032000000.0,
+          "revenue": 62020000000.0
+        }
+      }
+    ],
+    "NVDA": [
+      {
+        "accession": "0001045810-26-000075",
+        "end": "2026-07-26",
+        "filed": "2026-08-26",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2026-01-26",
+        "source_accessions": [
+          "0001045810-26-000075",
+          "0001045810-26-000052"
+        ],
+        "start": "2026-04-27",
+        "values": {
+          "capex": 2677000000.0,
+          "cfo": 24077000000.0,
+          "operating_income": 63734000000.0,
+          "revenue": 96221000000.0
+        }
+      },
+      {
+        "accession": "0001045810-26-000052",
+        "end": "2026-04-26",
+        "filed": "2026-05-20",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2026-01-26",
+        "source_accessions": [
+          "0001045810-26-000052"
+        ],
+        "start": "2026-01-26",
+        "values": {
+          "capex": 1757000000.0,
+          "cfo": 50344000000.0,
+          "operating_income": 53536000000.0,
+          "revenue": 81615000000.0
+        }
+      },
+      {
+        "accession": "0001045810-26-000021",
+        "end": "2026-01-25",
+        "filed": "2026-02-25",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-01-27",
+        "source_accessions": [
+          "0001045810-26-000021",
+          "0001045810-25-000230"
+        ],
+        "start": "2025-10-27",
+        "values": {
+          "capex": 1284000000.0,
+          "cfo": 36188000000.0,
+          "operating_income": 44299000000.0,
+          "revenue": 68127000000.0
+        }
+      },
+      {
+        "accession": "0001045810-25-000230",
+        "end": "2025-10-26",
+        "filed": "2025-11-19",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-01-27",
+        "source_accessions": [
+          "0001045810-25-000230",
+          "0001045810-25-000209"
+        ],
+        "start": "2025-07-28",
+        "values": {
+          "capex": 1636000000.0,
+          "cfo": 23751000000.0,
+          "operating_income": 36010000000.0,
+          "revenue": 57006000000.0
+        }
+      },
+      {
+        "accession": "0001045810-25-000209",
+        "end": "2025-07-27",
+        "filed": "2025-08-27",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-01-27",
+        "source_accessions": [
+          "0001045810-25-000209",
+          "0001045810-25-000116"
+        ],
+        "start": "2025-04-28",
+        "values": {
+          "capex": 1895000000.0,
+          "cfo": 15365000000.0,
+          "operating_income": 28440000000.0,
+          "revenue": 46743000000.0
+        }
+      },
+      {
+        "accession": "0001045810-25-000116",
+        "end": "2025-04-27",
+        "filed": "2025-05-28",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-01-27",
+        "source_accessions": [
+          "0001045810-25-000116"
+        ],
+        "start": "2025-01-27",
+        "values": {
+          "capex": 1227000000.0,
+          "cfo": 27414000000.0,
+          "operating_income": 21638000000.0,
+          "revenue": 44062000000.0
+        }
+      },
+      {
+        "accession": "0001045810-25-000023",
+        "end": "2025-01-26",
+        "filed": "2025-02-26",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-01-29",
+        "source_accessions": [
+          "0001045810-25-000023",
+          "0001045810-24-000316"
+        ],
+        "start": "2024-10-28",
+        "values": {
+          "capex": 1077000000.0,
+          "cfo": 16629000000.0,
+          "operating_income": 24034000000.0,
+          "revenue": 39331000000.0
+        }
+      },
+      {
+        "accession": "0001045810-24-000316",
+        "end": "2024-10-27",
+        "filed": "2024-11-20",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-01-29",
+        "source_accessions": [
+          "0001045810-24-000316",
+          "0001045810-24-000264"
+        ],
+        "start": "2024-07-29",
+        "values": {
+          "capex": 813000000.0,
+          "cfo": 17627000000.0,
+          "operating_income": 21869000000.0,
+          "revenue": 35082000000.0
+        }
+      },
+      {
+        "accession": "0001045810-24-000264",
+        "end": "2024-07-28",
+        "filed": "2024-08-28",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-01-29",
+        "source_accessions": [
+          "0001045810-24-000264",
+          "0001045810-24-000124"
+        ],
+        "start": "2024-04-29",
+        "values": {
+          "capex": 977000000.0,
+          "cfo": 14488000000.0,
+          "operating_income": 18642000000.0,
+          "revenue": 30040000000.0
+        }
+      },
+      {
+        "accession": "0001045810-24-000124",
+        "end": "2024-04-28",
+        "filed": "2024-05-29",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-01-29",
+        "source_accessions": [
+          "0001045810-24-000124"
+        ],
+        "start": "2024-01-29",
+        "values": {
+          "capex": 369000000.0,
+          "cfo": 15345000000.0,
+          "operating_income": 16909000000.0,
+          "revenue": 26044000000.0
+        }
+      },
+      {
+        "accession": "0001045810-24-000029",
+        "end": "2024-01-28",
+        "filed": "2024-02-21",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-01-30",
+        "source_accessions": [
+          "0001045810-24-000029",
+          "0001045810-23-000227"
+        ],
+        "start": "2023-10-30",
+        "values": {
+          "capex": 254000000.0,
+          "cfo": 11499000000.0,
+          "operating_income": 13614000000.0,
+          "revenue": 22103000000.0
+        }
+      },
+      {
+        "accession": "0001045810-23-000227",
+        "end": "2023-10-29",
+        "filed": "2023-11-21",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2023-01-30",
+        "source_accessions": [
+          "0001045810-23-000227",
+          "0001045810-23-000175"
+        ],
+        "start": "2023-07-31",
+        "values": {
+          "cfo": 7332000000.0,
+          "operating_income": 10417000000.0,
+          "revenue": 18120000000.0
+        }
+      }
+    ],
+    "ORCL": [
+      {
+        "accession": "0001193125-26-389274",
+        "end": "2026-08-31",
+        "filed": "2026-09-11",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2026-06-01",
+        "source_accessions": [
+          "0001193125-26-389274"
+        ],
+        "start": "2026-06-01",
+        "values": {
+          "capex": 28499000000.0,
+          "cfo": 23103000000.0,
+          "operating_income": 6728000000.0,
+          "revenue": 19345000000.0
+        }
+      },
+      {
+        "accession": "0001193125-26-277521",
+        "end": "2026-05-31",
+        "filed": "2026-06-22",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-06-01",
+        "source_accessions": [
+          "0001193125-26-277521",
+          "0001193125-26-101045"
+        ],
+        "start": "2026-03-01",
+        "values": {
+          "capex": 16493000000.0,
+          "cfo": 14620000000.0,
+          "operating_income": 6133000000.0,
+          "revenue": 19184000000.0
+        }
+      },
+      {
+        "accession": "0001193125-26-101045",
+        "end": "2026-02-28",
+        "filed": "2026-03-11",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-06-01",
+        "source_accessions": [
+          "0001193125-26-101045",
+          "0001193125-25-315925"
+        ],
+        "start": "2025-12-01",
+        "values": {
+          "capex": 18635000000.0,
+          "cfo": 7151000000.0,
+          "operating_income": 5464000000.0,
+          "revenue": 17190000000.0
+        }
+      },
+      {
+        "accession": "0001193125-25-315925",
+        "end": "2025-11-30",
+        "filed": "2025-12-11",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-06-01",
+        "source_accessions": [
+          "0001193125-25-315925",
+          "0001193125-25-200095"
+        ],
+        "start": "2025-09-01",
+        "values": {
+          "capex": 12033000000.0,
+          "cfo": 2066000000.0,
+          "operating_income": 4731000000.0,
+          "revenue": 16058000000.0
+        }
+      },
+      {
+        "accession": "0001193125-25-200095",
+        "end": "2025-08-31",
+        "filed": "2025-09-10",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-06-01",
+        "source_accessions": [
+          "0001193125-25-200095"
+        ],
+        "start": "2025-06-01",
+        "values": {
+          "capex": 8502000000.0,
+          "cfo": 8140000000.0,
+          "operating_income": 4277000000.0,
+          "revenue": 14926000000.0
+        }
+      },
+      {
+        "accession": "0000950170-25-087926",
+        "end": "2025-05-31",
+        "filed": "2025-06-18",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-06-01",
+        "source_accessions": [
+          "0000950170-25-087926",
+          "0000950170-25-037143"
+        ],
+        "start": "2025-03-01",
+        "values": {
+          "capex": 9080000000.0,
+          "cfo": 6157000000.0,
+          "operating_income": 5109000000.0,
+          "revenue": 15903000000.0
+        }
+      },
+      {
+        "accession": "0000950170-25-037143",
+        "end": "2025-02-28",
+        "filed": "2025-03-11",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-06-01",
+        "source_accessions": [
+          "0000950170-25-037143",
+          "0000950170-24-134973"
+        ],
+        "start": "2024-12-01",
+        "values": {
+          "capex": 5862000000.0,
+          "cfo": 5933000000.0,
+          "operating_income": 4358000000.0,
+          "revenue": 14130000000.0
+        }
+      },
+      {
+        "accession": "0000950170-24-134973",
+        "end": "2024-11-30",
+        "filed": "2024-12-10",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-06-01",
+        "source_accessions": [
+          "0000950170-24-134973",
+          "0000950170-24-104905"
+        ],
+        "start": "2024-09-01",
+        "values": {
+          "capex": 3970000000.0,
+          "cfo": 1304000000.0,
+          "operating_income": 4220000000.0,
+          "revenue": 14059000000.0
+        }
+      },
+      {
+        "accession": "0000950170-24-104905",
+        "end": "2024-08-31",
+        "filed": "2024-09-10",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-06-01",
+        "source_accessions": [
+          "0000950170-24-104905"
+        ],
+        "start": "2024-06-01",
+        "values": {
+          "capex": 2303000000.0,
+          "cfo": 7427000000.0,
+          "operating_income": 3991000000.0,
+          "revenue": 13307000000.0
+        }
+      },
+      {
+        "accession": "0000950170-24-075605",
+        "end": "2024-05-31",
+        "filed": "2024-06-20",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-06-01",
+        "source_accessions": [
+          "0000950170-24-075605",
+          "0000950170-24-029904"
+        ],
+        "start": "2024-03-01",
+        "values": {
+          "capex": 2798000000.0,
+          "cfo": 6081000000.0,
+          "operating_income": 4686000000.0,
+          "revenue": 14287000000.0
+        }
+      },
+      {
+        "accession": "0000950170-24-029904",
+        "end": "2024-02-29",
+        "filed": "2024-03-12",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2023-06-01",
+        "source_accessions": [
+          "0000950170-24-029904",
+          "0000950170-23-069682"
+        ],
+        "start": "2023-12-01",
+        "values": {
+          "capex": 1674000000.0,
+          "cfo": 5475000000.0,
+          "operating_income": 3750000000.0,
+          "revenue": 13280000000.0
+        }
+      },
+      {
+        "accession": "0000950170-23-069682",
+        "end": "2023-11-30",
+        "filed": "2023-12-12",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2023-06-01",
+        "source_accessions": [
+          "0000950170-23-069682",
+          "0000950170-23-047713"
+        ],
+        "start": "2023-09-01",
+        "values": {
+          "capex": 1080000000.0,
+          "cfo": 143000000.0,
+          "operating_income": 3622000000.0,
+          "revenue": 12941000000.0
+        }
+      }
+    ],
+    "TGT": [
+      {
+        "accession": "0000027419-26-000053",
+        "end": "2026-10-31",
+        "filed": "2026-11-25",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2026-02-01",
+        "source_accessions": [
+          "0000027419-26-000053",
+          "0000027419-26-000042"
+        ],
+        "start": "2026-08-02",
+        "values": {
+          "capex": 1358000000.0,
+          "cfo": 1208000000.0,
+          "operating_income": 1672000000.0,
+          "revenue": 27067000000.0
+        }
+      },
+      {
+        "accession": "0000027419-26-000042",
+        "end": "2026-08-01",
+        "filed": "2026-08-28",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2026-02-01",
+        "source_accessions": [
+          "0000027419-26-000042",
+          "0000027419-26-000022"
+        ],
+        "start": "2026-05-03",
+        "values": {
+          "capex": 1369000000.0,
+          "cfo": 3803000000.0,
+          "operating_income": 2560000000.0,
+          "revenue": 26539000000.0
+        }
+      },
+      {
+        "accession": "0000027419-26-000022",
+        "end": "2026-05-02",
+        "filed": "2026-05-29",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2026-02-01",
+        "source_accessions": [
+          "0000027419-26-000022"
+        ],
+        "start": "2026-02-01",
+        "values": {
+          "capex": 1035000000.0,
+          "cfo": 716000000.0,
+          "operating_income": 1135000000.0,
+          "revenue": 25443000000.0
+        }
+      },
+      {
+        "accession": "0000027419-26-000016",
+        "end": "2026-01-31",
+        "filed": "2026-03-11",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-02-02",
+        "source_accessions": [
+          "0000027419-26-000016",
+          "0000027419-25-000126"
+        ],
+        "start": "2025-11-02",
+        "values": {
+          "capex": 885000000.0,
+          "cfo": 3077000000.0,
+          "operating_income": 1380000000.0,
+          "revenue": 30453000000.0
+        }
+      },
+      {
+        "accession": "0000027419-25-000126",
+        "end": "2025-11-01",
+        "filed": "2025-11-26",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-02-02",
+        "source_accessions": [
+          "0000027419-25-000126",
+          "0000027419-25-000118"
+        ],
+        "start": "2025-08-03",
+        "values": {
+          "capex": 978000000.0,
+          "cfo": 1127000000.0,
+          "operating_income": 948000000.0,
+          "revenue": 25270000000.0
+        }
+      },
+      {
+        "accession": "0000027419-25-000118",
+        "end": "2025-08-02",
+        "filed": "2025-08-29",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-02-02",
+        "source_accessions": [
+          "0000027419-25-000118",
+          "0000027419-25-000101"
+        ],
+        "start": "2025-05-04",
+        "values": {
+          "capex": 1074000000.0,
+          "cfo": 2083000000.0,
+          "operating_income": 1317000000.0,
+          "revenue": 25211000000.0
+        }
+      },
+      {
+        "accession": "0000027419-25-000101",
+        "end": "2025-05-03",
+        "filed": "2025-05-30",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-02-02",
+        "source_accessions": [
+          "0000027419-25-000101"
+        ],
+        "start": "2025-02-02",
+        "values": {
+          "capex": 790000000.0,
+          "cfo": 275000000.0,
+          "operating_income": 1472000000.0,
+          "revenue": 23846000000.0
+        }
+      },
+      {
+        "accession": "0000027419-25-000018",
+        "end": "2025-02-01",
+        "filed": "2025-03-12",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-02-04",
+        "source_accessions": [
+          "0000027419-25-000018",
+          "0000027419-24-000179"
+        ],
+        "start": "2024-11-03",
+        "values": {
+          "capex": 923000000.0,
+          "cfo": 3289000000.0,
+          "operating_income": 1467000000.0,
+          "revenue": 30915000000.0
+        }
+      },
+      {
+        "accession": "0000027419-24-000179",
+        "end": "2024-11-02",
+        "filed": "2024-11-27",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-02-04",
+        "source_accessions": [
+          "0000027419-24-000179",
+          "0000027419-24-000152"
+        ],
+        "start": "2024-08-04",
+        "values": {
+          "capex": 655000000.0,
+          "cfo": 739000000.0,
+          "operating_income": 1168000000.0,
+          "revenue": 25668000000.0
+        }
+      },
+      {
+        "accession": "0000027419-24-000152",
+        "end": "2024-08-03",
+        "filed": "2024-08-30",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-02-04",
+        "source_accessions": [
+          "0000027419-24-000152",
+          "0000027419-24-000129"
+        ],
+        "start": "2024-05-05",
+        "values": {
+          "capex": 639000000.0,
+          "cfo": 2238000000.0,
+          "operating_income": 1635000000.0,
+          "revenue": 25452000000.0
+        }
+      },
+      {
+        "accession": "0000027419-24-000129",
+        "end": "2024-05-04",
+        "filed": "2024-05-31",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-02-04",
+        "source_accessions": [
+          "0000027419-24-000129"
+        ],
+        "start": "2024-02-04",
+        "values": {
+          "capex": 674000000.0,
+          "cfo": 1101000000.0,
+          "operating_income": 1296000000.0,
+          "revenue": 24531000000.0
+        }
+      },
+      {
+        "accession": "0000027419-24-000032",
+        "end": "2024-02-03",
+        "filed": "2024-03-13",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-01-29",
+        "source_accessions": [
+          "0000027419-24-000032",
+          "0000027419-23-000052"
+        ],
+        "start": "2023-10-29",
+        "values": {
+          "capex": 854000000.0,
+          "cfo": 3289000000.0,
+          "operating_income": 1865000000.0,
+          "revenue": 31919000000.0
+        }
+      }
+    ],
+    "WMT": [
+      {
+        "accession": "0000104169-26-000174",
+        "end": "2026-10-31",
+        "filed": "2026-11-30",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2026-02-01",
+        "source_accessions": [
+          "0000104169-26-000174",
+          "0000104169-26-000154"
+        ],
+        "start": "2026-08-01",
+        "values": {
+          "capex": 8440000000.0,
+          "cfo": 9726000000.0,
+          "operating_income": 7770000000.0,
+          "revenue": 188835000000.0
+        }
+      },
+      {
+        "accession": "0000104169-26-000154",
+        "end": "2026-07-31",
+        "filed": "2026-08-28",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2026-02-01",
+        "source_accessions": [
+          "0000104169-26-000154",
+          "0000104169-26-000102"
+        ],
+        "start": "2026-05-01",
+        "values": {
+          "capex": 7497000000.0,
+          "cfo": 14972000000.0,
+          "operating_income": 9383000000.0,
+          "revenue": 187937000000.0
+        }
+      },
+      {
+        "accession": "0000104169-26-000102",
+        "end": "2026-04-30",
+        "filed": "2026-05-29",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2026-02-01",
+        "source_accessions": [
+          "0000104169-26-000102"
+        ],
+        "start": "2026-02-01",
+        "values": {
+          "capex": 6684000000.0,
+          "cfo": 4738000000.0,
+          "operating_income": 7493000000.0,
+          "revenue": 177751000000.0
+        }
+      },
+      {
+        "accession": "0000104169-26-000055",
+        "end": "2026-01-31",
+        "filed": "2026-03-13",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2025-02-01",
+        "source_accessions": [
+          "0000104169-26-000055",
+          "0000104169-25-000191"
+        ],
+        "start": "2025-11-01",
+        "values": {
+          "capex": 8015000000.0,
+          "cfo": 14113000000.0,
+          "operating_income": 8708000000.0,
+          "revenue": 190656000000.0
+        }
+      },
+      {
+        "accession": "0000104169-25-000191",
+        "end": "2025-10-31",
+        "filed": "2025-12-03",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2025-02-01",
+        "source_accessions": [
+          "0000104169-25-000191",
+          "0000104169-25-000137"
+        ],
+        "start": "2025-08-01",
+        "values": {
+          "capex": 7218000000.0,
+          "cfo": 9100000000.0,
+          "operating_income": 6696000000.0,
+          "revenue": 179496000000.0
+        }
+      },
+      {
+        "accession": "0000104169-25-000137",
+        "end": "2025-07-31",
+        "filed": "2025-08-29",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2025-02-01",
+        "source_accessions": [
+          "0000104169-25-000137",
+          "0000104169-25-000090"
+        ],
+        "start": "2025-05-01",
+        "values": {
+          "capex": 6423000000.0,
+          "cfo": 12941000000.0,
+          "operating_income": 7286000000.0,
+          "revenue": 177402000000.0
+        }
+      },
+      {
+        "accession": "0000104169-25-000090",
+        "end": "2025-04-30",
+        "filed": "2025-06-06",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2025-02-01",
+        "source_accessions": [
+          "0000104169-25-000090"
+        ],
+        "start": "2025-02-01",
+        "values": {
+          "capex": 4986000000.0,
+          "cfo": 5411000000.0,
+          "operating_income": 7135000000.0,
+          "revenue": 165609000000.0
+        }
+      },
+      {
+        "accession": "0000104169-25-000021",
+        "end": "2025-01-31",
+        "filed": "2025-03-14",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2024-02-01",
+        "source_accessions": [
+          "0000104169-25-000021",
+          "0000104169-24-000178"
+        ],
+        "start": "2024-11-01",
+        "values": {
+          "capex": 7087000000.0,
+          "cfo": 13525000000.0,
+          "operating_income": 7859000000.0,
+          "revenue": 180554000000.0
+        }
+      },
+      {
+        "accession": "0000104169-24-000178",
+        "end": "2024-10-31",
+        "filed": "2024-12-06",
+        "fiscal_quarter": 3,
+        "fiscal_year_start": "2024-02-01",
+        "source_accessions": [
+          "0000104169-24-000178",
+          "0000104169-24-000141"
+        ],
+        "start": "2024-08-01",
+        "values": {
+          "capex": 6189000000.0,
+          "cfo": 6561000000.0,
+          "operating_income": 6708000000.0,
+          "revenue": 169588000000.0
+        }
+      },
+      {
+        "accession": "0000104169-24-000141",
+        "end": "2024-07-31",
+        "filed": "2024-08-30",
+        "fiscal_quarter": 2,
+        "fiscal_year_start": "2024-02-01",
+        "source_accessions": [
+          "0000104169-24-000141",
+          "0000104169-24-000105"
+        ],
+        "start": "2024-05-01",
+        "values": {
+          "capex": 5831000000.0,
+          "cfo": 12108000000.0,
+          "operating_income": 7940000000.0,
+          "revenue": 169335000000.0
+        }
+      },
+      {
+        "accession": "0000104169-24-000105",
+        "end": "2024-04-30",
+        "filed": "2024-06-07",
+        "fiscal_quarter": 1,
+        "fiscal_year_start": "2024-02-01",
+        "source_accessions": [
+          "0000104169-24-000105"
+        ],
+        "start": "2024-02-01",
+        "values": {
+          "capex": 4676000000.0,
+          "cfo": 4249000000.0,
+          "operating_income": 6841000000.0,
+          "revenue": 161508000000.0
+        }
+      },
+      {
+        "accession": "0000104169-24-000056",
+        "end": "2024-01-31",
+        "filed": "2024-03-15",
+        "fiscal_quarter": 4,
+        "fiscal_year_start": "2023-02-01",
+        "source_accessions": [
+          "0000104169-24-000056",
+          "0000104169-23-000132"
+        ],
+        "start": "2023-11-01",
+        "values": {
+          "capex": 5932000000.0,
+          "cfo": 16712000000.0,
+          "operating_income": 7254000000.0,
+          "revenue": 173388000000.0
+        }
+      }
+    ]
+  }
+}

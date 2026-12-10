@@ -1,0 +1,609 @@
+{
+  "MSFT": {
+    "accession": "0001193125-26-323660",
+    "segments": [
+      {
+        "name": "Productivity And Business Processes",
+        "revenue": 139996000000.0,
+        "prior_revenue": 120810000000.0,
+        "operating_income": 83879000000.0
+      },
+      {
+        "name": "Intelligent Cloud",
+        "revenue": 137791000000.0,
+        "prior_revenue": 106265000000.0,
+        "operating_income": 56972000000.0
+      },
+      {
+        "name": "More Personal Computing",
+        "revenue": 54052000000.0,
+        "prior_revenue": 54649000000.0,
+        "operating_income": 14386000000.0
+      }
+    ],
+    "products": [
+      {
+        "name": "Service Other",
+        "revenue": 267143000000.0,
+        "prior_revenue": 217778000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Server Products And Cloud Services",
+        "revenue": 129425000000.0,
+        "prior_revenue": 98435000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Microsoft Three Six Five Commercial Products And Cloud Services",
+        "revenue": 101997000000.0,
+        "prior_revenue": 87767000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Product",
+        "revenue": 64696000000.0,
+        "prior_revenue": 63946000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "XBOX",
+        "revenue": 21790000000.0,
+        "prior_revenue": 23455000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Linked In Corporation",
+        "revenue": 19817000000.0,
+        "prior_revenue": 17812000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Windows And Devices",
+        "revenue": 17084000000.0,
+        "prior_revenue": 17314000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Search Advertising",
+        "revenue": 15176000000.0,
+        "prior_revenue": 13878000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Microsoft Three Six Five Consumer Products And Cloud Services",
+        "revenue": 9175000000.0,
+        "prior_revenue": 7404000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Dynamics Products And Cloud Services",
+        "revenue": 9006000000.0,
+        "prior_revenue": 7827000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Enterprise And Partner Services",
+        "revenue": 8260000000.0,
+        "prior_revenue": 7760000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Other Products And Services",
+        "revenue": 109000000.0,
+        "prior_revenue": 72000000.0,
+        "operating_income": null
+      }
+    ]
+  },
+  "ORCL": {
+    "accession": "0001193125-26-277521",
+    "segments": [
+      {
+        "name": "Cloud And Software Business",
+        "revenue": 58530000000.0,
+        "prior_revenue": 49230000000.0,
+        "operating_income": 34468000000.0
+      },
+      {
+        "name": "Services Business",
+        "revenue": 5743000000.0,
+        "prior_revenue": 5233000000.0,
+        "operating_income": 1533000000.0
+      },
+      {
+        "name": "Hardware Business",
+        "revenue": 3084000000.0,
+        "prior_revenue": 2936000000.0,
+        "operating_income": 2017000000.0
+      }
+    ],
+    "products": [
+      {
+        "name": "Cloud Revenues",
+        "revenue": 33989000000.0,
+        "prior_revenue": 24506000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Software Revenues",
+        "revenue": 24541000000.0,
+        "prior_revenue": 24724000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Software Support",
+        "revenue": 19804000000.0,
+        "prior_revenue": 19523000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Cloud Infrastructure",
+        "revenue": 18101000000.0,
+        "prior_revenue": 10234000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Cloud Applications",
+        "revenue": 15888000000.0,
+        "prior_revenue": 14272000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Software License",
+        "revenue": 4737000000.0,
+        "prior_revenue": 5201000000.0,
+        "operating_income": null
+      }
+    ]
+  },
+  "CRM": {
+    "accession": "0001108524-26-000060",
+    "segments": [],
+    "products": [
+      {
+        "name": "Subscriptionand Support",
+        "revenue": 39388000000.0,
+        "prior_revenue": 35679000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Agentforce Service",
+        "revenue": 9818000000.0,
+        "prior_revenue": 9054000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Agentforce Sales",
+        "revenue": 9028000000.0,
+        "prior_revenue": 8322000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Agentforce360 Platform Slack And Other",
+        "revenue": 8882000000.0,
+        "prior_revenue": 7247000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Agentforce Integration And Agentforce Analytics",
+        "revenue": 6232000000.0,
+        "prior_revenue": 5775000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Agentforce Marketing And Agentforce Commerce",
+        "revenue": 5428000000.0,
+        "prior_revenue": 5281000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Professional Servicesand Other",
+        "revenue": 2137000000.0,
+        "prior_revenue": 2216000000.0,
+        "operating_income": null
+      }
+    ]
+  },
+  "GOOGL": {
+    "accession": "0001652044-26-000018",
+    "segments": [
+      {
+        "name": "Google Services",
+        "revenue": 342721000000.0,
+        "prior_revenue": 304930000000.0,
+        "operating_income": 139404000000.0
+      },
+      {
+        "name": "Google Cloud",
+        "revenue": 58705000000.0,
+        "prior_revenue": 43229000000.0,
+        "operating_income": 13910000000.0
+      },
+      {
+        "name": "All Other Segments",
+        "revenue": 1537000000.0,
+        "prior_revenue": 1648000000.0,
+        "operating_income": -7515000000.0
+      }
+    ],
+    "products": []
+  },
+  "META": {
+    "accession": "0001628280-26-003942",
+    "segments": [
+      {
+        "name": "Family Of Apps",
+        "revenue": 198759000000.0,
+        "prior_revenue": 162355000000.0,
+        "operating_income": 102469000000.0
+      },
+      {
+        "name": "Reality Labs",
+        "revenue": 2207000000.0,
+        "prior_revenue": 2146000000.0,
+        "operating_income": -19193000000.0
+      }
+    ],
+    "products": []
+  },
+  "AMZN": {
+    "accession": "0001018724-26-000004",
+    "segments": [
+      {
+        "name": "North America Segment",
+        "revenue": 426305000000.0,
+        "prior_revenue": 387497000000.0,
+        "operating_income": 29619000000.0
+      },
+      {
+        "name": "International Segment",
+        "revenue": 161894000000.0,
+        "prior_revenue": 142906000000.0,
+        "operating_income": 4750000000.0
+      },
+      {
+        "name": "Amazon Web Services Segment",
+        "revenue": 128725000000.0,
+        "prior_revenue": 107556000000.0,
+        "operating_income": 45606000000.0
+      }
+    ],
+    "products": [
+      {
+        "name": "Service",
+        "revenue": 420658000000.0,
+        "prior_revenue": 365648000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Product",
+        "revenue": 296266000000.0,
+        "prior_revenue": 272311000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Online Stores",
+        "revenue": 269287000000.0,
+        "prior_revenue": 247029000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Third Party Seller Services",
+        "revenue": 172162000000.0,
+        "prior_revenue": 156146000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Amazon Web Services",
+        "revenue": 128725000000.0,
+        "prior_revenue": 107556000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Advertising",
+        "revenue": 68635000000.0,
+        "prior_revenue": 56214000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Subscription Services",
+        "revenue": 49619000000.0,
+        "prior_revenue": 44374000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Physical Stores",
+        "revenue": 22561000000.0,
+        "prior_revenue": 21215000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Other Services",
+        "revenue": 5935000000.0,
+        "prior_revenue": 5425000000.0,
+        "operating_income": null
+      }
+    ]
+  },
+  "NVDA": {
+    "accession": "0001045810-26-000021",
+    "segments": [
+      {
+        "name": "Compute And Networking Segment",
+        "revenue": 193479000000.0,
+        "prior_revenue": 116193000000.0,
+        "operating_income": 130141000000.0
+      },
+      {
+        "name": "Graphics Segment",
+        "revenue": 22459000000.0,
+        "prior_revenue": 14304000000.0,
+        "operating_income": 9156000000.0
+      }
+    ],
+    "products": [
+      {
+        "name": "Data Center",
+        "revenue": 193737000000.0,
+        "prior_revenue": 115186000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Compute",
+        "revenue": 162361000000.0,
+        "prior_revenue": 102196000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Networking",
+        "revenue": 31376000000.0,
+        "prior_revenue": 12990000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Gaming",
+        "revenue": 16042000000.0,
+        "prior_revenue": 11350000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Professional Visualization",
+        "revenue": 3191000000.0,
+        "prior_revenue": 1878000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Automotive",
+        "revenue": 2349000000.0,
+        "prior_revenue": 1694000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "OEM And Other",
+        "revenue": 619000000.0,
+        "prior_revenue": 389000000.0,
+        "operating_income": null
+      }
+    ]
+  },
+  "AMD": {
+    "accession": "0000002488-26-000018",
+    "segments": [
+      {
+        "name": "Data Center",
+        "revenue": 16635000000.0,
+        "prior_revenue": 12579000000.0,
+        "operating_income": 3603000000.0
+      },
+      {
+        "name": "Client And Gaming",
+        "revenue": 14550000000.0,
+        "prior_revenue": 9649000000.0,
+        "operating_income": 2855000000.0
+      },
+      {
+        "name": "Embedded",
+        "revenue": 3454000000.0,
+        "prior_revenue": 3557000000.0,
+        "operating_income": 1243000000.0
+      }
+    ],
+    "products": []
+  },
+  "AVGO": {
+    "accession": "0001730168-25-000121",
+    "segments": [
+      {
+        "name": "Semiconductor Solutions",
+        "revenue": 36858000000.0,
+        "prior_revenue": 30096000000.0,
+        "operating_income": 21232000000.0
+      },
+      {
+        "name": "Infrastructure Software",
+        "revenue": 27029000000.0,
+        "prior_revenue": 21478000000.0,
+        "operating_income": 20765000000.0
+      }
+    ],
+    "products": [
+      {
+        "name": "Product",
+        "revenue": 44847000000.0,
+        "prior_revenue": 34960000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Subscriptionsand Services",
+        "revenue": 19040000000.0,
+        "prior_revenue": 16614000000.0,
+        "operating_income": null
+      }
+    ]
+  },
+  "COST": {
+    "accession": "0000909832-26-000093",
+    "segments": [
+      {
+        "name": "United States",
+        "revenue": 219823000000.0,
+        "prior_revenue": 200046000000.0,
+        "operating_income": 7647000000.0
+      },
+      {
+        "name": "Other International",
+        "revenue": 42770000000.0,
+        "prior_revenue": 38266000000.0,
+        "operating_income": 1931000000.0
+      },
+      {
+        "name": "Canada",
+        "revenue": 40561000000.0,
+        "prior_revenue": 36923000000.0,
+        "operating_income": 2107000000.0
+      }
+    ],
+    "products": [
+      {
+        "name": "Product",
+        "revenue": 297247000000.0,
+        "prior_revenue": 269912000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Foodand Sundries",
+        "revenue": 116788000000.0,
+        "prior_revenue": 109564000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Non Foods",
+        "revenue": 77375000000.0,
+        "prior_revenue": 71190000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Other",
+        "revenue": 61369000000.0,
+        "prior_revenue": 51170000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Fresh Food",
+        "revenue": 41715000000.0,
+        "prior_revenue": 37988000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Membership",
+        "revenue": 5907000000.0,
+        "prior_revenue": 5323000000.0,
+        "operating_income": null
+      }
+    ]
+  },
+  "WMT": {
+    "accession": "0000104169-26-000055",
+    "segments": [
+      {
+        "name": "Walmart US",
+        "revenue": 485599000000.0,
+        "prior_revenue": 465009000000.0,
+        "operating_income": 25158000000.0
+      },
+      {
+        "name": "Walmart International",
+        "revenue": 131988000000.0,
+        "prior_revenue": 123363000000.0,
+        "operating_income": 5103000000.0
+      },
+      {
+        "name": "Sams Club US",
+        "revenue": 95540000000.0,
+        "prior_revenue": 92561000000.0,
+        "operating_income": 2442000000.0
+      }
+    ],
+    "products": []
+  },
+  "TGT": {
+    "accession": "0000027419-26-000016",
+    "segments": [
+      {
+        "name": "Reportable Segment",
+        "revenue": 104780000000.0,
+        "prior_revenue": 106566000000.0,
+        "operating_income": null
+      }
+    ],
+    "products": [
+      {
+        "name": "Product",
+        "revenue": 102717000000.0,
+        "prior_revenue": 104820000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Food And Beverage",
+        "revenue": 24136000000.0,
+        "prior_revenue": 23828000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Household Essentials",
+        "revenue": 18017000000.0,
+        "prior_revenue": 18614000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Hardlines",
+        "revenue": 15800000000.0,
+        "prior_revenue": 15784000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Apparel And Accessories",
+        "revenue": 15737000000.0,
+        "prior_revenue": 16505000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Home Furnishings And Decor",
+        "revenue": 15608000000.0,
+        "prior_revenue": 16699000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Beauty",
+        "revenue": 13214000000.0,
+        "prior_revenue": 13173000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Advertising Revenue",
+        "revenue": 915000000.0,
+        "prior_revenue": 649000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Other Other Revenue",
+        "revenue": 626000000.0,
+        "prior_revenue": 521000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Credit Card Profit Sharing",
+        "revenue": 522000000.0,
+        "prior_revenue": 576000000.0,
+        "operating_income": null
+      },
+      {
+        "name": "Other Product",
+        "revenue": 205000000.0,
+        "prior_revenue": 217000000.0,
+        "operating_income": null
+      }
+    ]
+  }
+}

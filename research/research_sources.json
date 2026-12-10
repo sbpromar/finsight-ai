@@ -1,0 +1,374 @@
+{
+  "MSFT": {
+    "cik": 789019,
+    "note": {
+      "accession": "0001193125-26-323660",
+      "description": "Microsoft указывает, что направляет капитальные вложения на облачные сервисы, обучение моделей ИИ и инфраструктуру, в том числе дата-центры. В отчёте отдельно упомянуты договоры аренды дата-центров.",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    },
+    "returns": {
+      "asset_name": "MSFT",
+      "benchmark_name": "Nasdaq Computer Index",
+      "base_year": 2021,
+      "asset": [
+        100,
+        96,
+        128,
+        169,
+        190,
+        143
+      ],
+      "benchmark": [
+        100,
+        82,
+        112,
+        162,
+        184,
+        260
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm",
+      "filed": "2026-10-21"
+    }
+  },
+  "ORCL": {
+    "cik": 1341439,
+    "note": {
+      "accession": "0001193125-26-277521",
+      "description": "Oracle объясняет рост денежных капитальных затрат расширением дата-центров. По словам компании, затраты выросли с $21,2 млрд до $55,7 млрд за финансовый год.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+    },
+    "returns": {
+      "asset_name": "ORCL",
+      "benchmark_name": "Dow Jones U.S. Technology Total Return Index",
+      "base_year": 2021,
+      "asset": [
+        100,
+        37.95,
+        106.8,
+        132.03,
+        231.5,
+        206.82
+      ],
+      "benchmark": [
+        100,
+        42.02,
+        68.89,
+        136.76,
+        172.38,
+        189.86
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm",
+      "filed": "2026-09-25"
+    }
+  },
+  "CRM": {
+    "cik": 1108524,
+    "note": {
+      "accession": "0001108524-26-000060",
+      "description": "Salesforce указывает, что основной частью инвестиционного оттока стали приобретения, прежде всего Informatica. Денежный CapEx показан отдельно. Поэтому FCF после CapEx сам по себе не отражает денежные расходы на сделки.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm"
+    },
+    "returns": {
+      "asset_name": "CRM",
+      "benchmark_name": "Nasdaq Computer & Data Processing Index",
+      "base_year": 2021,
+      "asset": [
+        100,
+        103.13,
+        74.47,
+        124.62,
+        151.49,
+        94.12
+      ],
+      "benchmark": [
+        100,
+        125.39,
+        97.23,
+        150.6,
+        197.73,
+        256.61
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm",
+      "filed": "2026-04-16"
+    }
+  },
+  "GOOGL": {
+    "cik": 1652044,
+    "note": {
+      "accession": "0001652044-26-000018",
+      "description": "Alphabet связывает капитальные затраты преимущественно с технической инфраструктурой. Компания отдельно отмечает инвестиции в серверы, сетевое оборудование и дата-центры для роста спроса и развития ИИ.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+    },
+    "returns": {
+      "asset_name": "GOOG, класс C",
+      "benchmark_name": "RDG Internet Composite Index",
+      "base_year": 2020,
+      "asset": [
+        100,
+        165.17,
+        101.3,
+        160.89,
+        218.2,
+        360.95
+      ],
+      "benchmark": [
+        100,
+        97.88,
+        59.35,
+        86.6,
+        115.41,
+        138.27
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm",
+      "filed": "2026-04-24"
+    }
+  },
+  "META": {
+    "cik": 1326801,
+    "note": {
+      "accession": "0001628280-26-003942",
+      "description": "Meta объясняет прирост операционного денежного потока увеличением поступлений от клиентов и меньшими денежными выплатами по налогам. Рост операционных расходов частично компенсировал этот эффект.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+    },
+    "returns": {
+      "asset_name": "META",
+      "benchmark_name": "Группа сравнения Meta",
+      "base_year": 2020,
+      "asset": [
+        100,
+        123.13,
+        44.05,
+        129.58,
+        215.16,
+        243.32
+      ],
+      "benchmark": [
+        100,
+        131.33,
+        92.25,
+        151.42,
+        263.18,
+        445.33
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm",
+      "filed": "2026-04-16"
+    }
+  },
+  "AMZN": {
+    "cik": 1018724,
+    "note": {
+      "accession": "0001018724-26-000004",
+      "description": "Amazon связывает денежный CapEx преимущественно с технологической инфраструктурой, значительная часть которой поддерживает AWS, и с расширением сети исполнения заказов.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+    },
+    "returns": {
+      "asset_name": "AMZN",
+      "benchmark_name": "NYSE Technology Index",
+      "base_year": 2020,
+      "asset": [
+        100,
+        102,
+        52,
+        93,
+        135,
+        142
+      ],
+      "benchmark": [
+        100,
+        117,
+        69,
+        116,
+        143,
+        197
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
+      "filed": "2026-04-09"
+    }
+  },
+  "NVDA": {
+    "cik": 1045810,
+    "note": {
+      "accession": "0001045810-26-000021",
+      "description": "NVIDIA сообщает, что денежные капзатраты выросли примерно с $3,4 млрд до $6,1 млрд, и ожидает дальнейших вложений для поддержки роста. Ожидание относится к планам руководства.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+    },
+    "returns": {
+      "asset_name": "NVDA",
+      "benchmark_name": "Nasdaq-100",
+      "base_year": 2021,
+      "asset": [
+        100,
+        175.98,
+        157.05,
+        470.88,
+        1100.69,
+        1445.67
+      ],
+      "benchmark": [
+        100,
+        111.83,
+        94.13,
+        134.78,
+        168.46,
+        198.1
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm",
+      "filed": "2026-05-12"
+    }
+  },
+  "AMD": {
+    "cik": 2488,
+    "note": {
+      "accession": "0000002488-26-000018",
+      "description": "AMD объясняет существенную часть оттока оборотного капитала в продолжающихся операциях ростом запасов для выпуска продуктов подразделения Data Center.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+    },
+    "returns": {
+      "asset_name": "AMD",
+      "benchmark_name": "S&P 500 Semiconductor & Semiconductor Equipment",
+      "base_year": 2020,
+      "asset": [
+        100,
+        317,
+        140,
+        319,
+        271,
+        234
+      ],
+      "benchmark": [
+        100,
+        214,
+        134,
+        282,
+        537,
+        547
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm",
+      "filed": "2026-03-27"
+    }
+  },
+  "AVGO": {
+    "cik": 1730168,
+    "note": {
+      "accession": "0001730168-25-000121",
+      "description": "Broadcom связывает снижение общего инвестиционного оттока прежде всего с покупкой VMware в предыдущем году. Денежный CapEx в этом расчёте рассматривается отдельно от приобретений.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+    },
+    "returns": {
+      "asset_name": "AVGO",
+      "benchmark_name": "Nasdaq-100",
+      "base_year": 2020,
+      "asset": [
+        100,
+        156.83,
+        143.7,
+        261.58,
+        535.1,
+        1182.35
+      ],
+      "benchmark": [
+        100,
+        144.43,
+        106.05,
+        131.38,
+        187.18,
+        243.37
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm",
+      "filed": "2026-03-02"
+    }
+  },
+  "COST": {
+    "cik": 909832,
+    "note": {
+      "accession": "0000909832-26-000093",
+      "description": "Costco относит к основным направлениям капитальных вложений новые и обновляемые склады, информационные системы, производственные и распределительные объекты.",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+    },
+    "returns": {
+      "asset_name": "COST",
+      "benchmark_name": "S&P Retail Select Index",
+      "base_year": 2020,
+      "asset": [
+        100,
+        133.65,
+        158.84,
+        163.78,
+        276.32,
+        293.59
+      ],
+      "benchmark": [
+        100,
+        184.84,
+        128.26,
+        129.0,
+        154.78,
+        173.48
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm",
+      "filed": "2025-12-04"
+    }
+  },
+  "WMT": {
+    "cik": 104169,
+    "note": {
+      "accession": "0000104169-26-000055",
+      "description": "Walmart связывает рост операционного потока с операционной прибылью, меньшими денежными выплатами по налогам и сроками платежей. Более высокий CapEx на развитие продаж в разных каналах частично снизил рост FCF.",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"
+    },
+    "returns": {
+      "asset_name": "WMT",
+      "benchmark_name": "S&P 500 Consumer Discretionary Distribution & Retail",
+      "base_year": 2021,
+      "asset": [
+        100,
+        101.1,
+        105.67,
+        123.22,
+        222.2,
+        272.28
+      ],
+      "benchmark": [
+        100,
+        108.64,
+        88.85,
+        114.73,
+        161.2,
+        164.12
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm",
+      "filed": "2026-04-23"
+    }
+  },
+  "TGT": {
+    "cik": 27419,
+    "note": {
+      "accession": "0000027419-26-000016",
+      "description": "Target связывает прирост капитальных затрат главным образом с новыми магазинами и реконструкцией. В отчёте также указаны вложения в цепочку поставок.",
+      "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm"
+    },
+    "returns": {
+      "asset_name": "TGT",
+      "benchmark_name": "Группа розничных компаний Target",
+      "base_year": 2020,
+      "asset": [
+        100,
+        203.29,
+        160.71,
+        143.24,
+        139.81,
+        66.89
+      ],
+      "benchmark": [
+        100,
+        145.32,
+        123.48,
+        168.88,
+        229.6,
+        176.65
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/27419/000162828026027508/tgt-20260426.htm",
+      "filed": "2026-04-27"
+    }
+  }
+}
